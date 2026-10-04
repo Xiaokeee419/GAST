@@ -1,4 +1,4 @@
-"""可跨进程复用的确定性随机种子。"""
+"""Deterministic random seeds reproducible across processes."""
 from __future__ import annotations
 
 import random
@@ -21,7 +21,7 @@ def derive_seed(
     stream: int=0,
     semantic_ordinal: int=0,
 ) -> int:
-    """按配对、步数、角色和语义身份派生与进程顺序无关的种子。"""
+    """Derive seeds from pair, step, role, and semantic identity independently of process order."""
     values = (base_seed, pair_id, step, stream, semantic_ordinal)
     if any((isinstance(value, bool) or not isinstance(value, int) for value in values)):
         raise TypeError('stable_seed inputs must be integers')
@@ -33,7 +33,7 @@ def derive_seed(
 
 
 def seed_environment(seed: int, threads: int) -> None:
-    """设置随机种子和线程数，保持既有 cuDNN 后端配置。"""
+    """Set random seeds and thread counts while preserving the existing cuDNN backend configuration."""
     random.seed(seed)
     np.random.seed(seed)
     torch.manual_seed(seed)

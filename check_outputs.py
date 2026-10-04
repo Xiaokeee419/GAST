@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""检查生成结果并导出图像清单。"""
+"""Check generated outputs and export an image manifest."""
 from pathlib import Path
 import sys
 

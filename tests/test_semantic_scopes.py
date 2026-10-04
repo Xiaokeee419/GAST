@@ -1,4 +1,4 @@
-"""检验配对身份、实例保留和完整输入覆盖。"""
+"""Verify pair identities, instance retention, and complete input coverage."""
 import copy
 import json
 import os
@@ -16,7 +16,7 @@ class LoaderTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.path = Path(self.temp.name) / 'scopes.json'
         self.pairs = [{'index': 0, 'source': '10.png', 'target': '10.jpg'}]
-        self.metadata = {'10.jpg': {'image_size': [100, 80], 'num_kept_boxes': 2, 'picked': [{'semantic_unit_id': 'unit', 'candidate_instance': i, 'kept_for_union': True, 'box': [10, 10, 60, 70], 'label': '对象', 'semantic_type': 'entity', 'crop_policy': 'preserve_group', 'score': 0.5} for i in range(2)]}}
+        self.metadata = {'10.jpg': {'image_size': [100, 80], 'num_kept_boxes': 2, 'picked': [{'semantic_unit_id': 'unit', 'candidate_instance': i, 'kept_for_union': True, 'box': [10, 10, 60, 70], 'label': 'object', 'semantic_type': 'entity', 'crop_policy': 'preserve_group', 'score': 0.5} for i in range(2)]}}
 
     def tearDown(self):
         self.temp.cleanup()
@@ -48,7 +48,7 @@ class LoaderTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.load()
 
-    @unittest.skipUnless(os.environ.get('GAST_DATA_ROOT'), '完整数据测试需要 GAST_DATA_ROOT')
+    @unittest.skipUnless(os.environ.get('GAST_DATA_ROOT'), 'Full-data tests require GAST_DATA_ROOT')
     def test_full1000(self):
         config = load_config(Path(__file__).resolve().parents[1] / 'configs/full1000.yaml')
         (pairs, scopes, stats) = load_dataset(os.environ['GAST_DATA_ROOT'], config)

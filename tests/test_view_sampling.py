@@ -1,4 +1,4 @@
-"""跨检查点的视图尺寸、scope 策略及随机流独立性。"""
+"""Verify view dimensions, scope policies, and independent random streams across checkpoints."""
 import random
 import unittest
 import torch
@@ -21,7 +21,7 @@ class ViewTests(unittest.TestCase):
             's::instance=0',
             's',
             0,
-            '对象',
+            'object',
             'entity',
             'tight_jitter',
             (0.2, 0.2, 0.8, 0.8),

@@ -1,4 +1,4 @@
-"""验证配置可移植性、最终标注和原配对随机流的身份。"""
+"""Verify configuration portability, finalized annotations, and original pair random-stream identities."""
 from __future__ import annotations
 import copy
 from dataclasses import replace

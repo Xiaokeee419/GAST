@@ -1,4 +1,4 @@
-"""用独立直写数学实现核对 CFPA、层均值、梯度与逐语义 momentum。"""
+"""Verify CFPA, layer means, gradients, and per-semantic momentum against independent direct mathematical implementations."""
 import itertools
 import unittest
 import numpy as np

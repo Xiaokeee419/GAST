@@ -1,4 +1,4 @@
-"""HWSA：由模型实际视觉 blocks 推导纳入层，并逐层计算 CLS + CFPA。"""
+"""HWSA: select layers from the actual visual blocks and compute CLS + CFPA for each layer."""
 from __future__ import annotations
 
 from typing import Mapping, Sequence, TYPE_CHECKING
@@ -13,16 +13,16 @@ from .patch_alignment import compute_patch_similarity, compute_full_patch_alignm
 
 
 def get_hierarchy_layers(model: VisualSurrogate) -> list[int]:
-    """由真实 block 数确定零基层集合：去掉前四分之一和最后一层。"""
+    """Determine zero-based layer indices from the actual block count, excluding the first quarter and the final layer."""
     count = len(model.visual_blocks())
     layers = list(range(int(count * 0.25), count - 1))
     if not layers:
-        raise ValueError('视觉 block 数量不足')
+        raise ValueError('Insufficient visual blocks')
     return layers
 
 
 def register_hierarchy_hooks(model: VisualSurrogate, layers: Sequence[int]) -> None:
-    """安装中间层特征 hooks，并清理上一次的 hooks 与缓存。"""
+    """Register intermediate feature hooks and clear previous hooks and caches."""
     model.remove_hooks()
     model.intermediate_features.clear()
     for layer in layers:
@@ -34,7 +34,7 @@ def register_hierarchy_hooks(model: VisualSurrogate, layers: Sequence[int]) -> N
 def collect_hierarchy_features(
     model: VisualSurrogate, images: torch.Tensor, layers: Sequence[int], *, target: bool = False
 ) -> dict[int, torch.Tensor]:
-    """提取层特征；target 分支使用 no-grad 后的独立副本。"""
+    """Extract layer features; use independent copies produced under no-grad for the target branch."""
     model.intermediate_features.clear()
     if target:
         with torch.no_grad():
@@ -44,7 +44,7 @@ def collect_hierarchy_features(
         model(images)
         features = dict(model.intermediate_features)
     if sorted(features) != list(layers):
-        raise RuntimeError('HWSA 实际 hooks 与纳入层不一致')
+        raise RuntimeError('Actual HWSA hooks do not match the selected layers')
     return features
 
 
@@ -52,7 +52,7 @@ def compute_hierarchy_wide_alignment(
     adversarial: Mapping[int, torch.Tensor], target: Mapping[int, torch.Tensor],
     layers: Sequence[int], matcher: HungarianMatcher, weights: Mapping[str, float],
 ) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor, torch.Tensor]:
-    """计算单模型的层均值损失及逐层 CLS、CFPA 和加权损失。"""
+    """Compute the mean loss across layers for one model, with per-layer CLS, CFPA, and weighted losses."""
     cls_losses, matrices = [], []
     for layer in layers:
         adv, ref = adversarial[layer][0], target[layer][0]

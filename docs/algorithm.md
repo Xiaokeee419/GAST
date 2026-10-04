@@ -1,28 +1,28 @@
-# 方法与实现
+# Method and Implementation
 
 ## 1. SSC — Semantic Scope Construction
 
-输入为 source 图像、target 图像以及预计算的 target semantic metadata。一个 `kept_for_union=true` 的 picked region 对应一个 semantic branch；同一 semantic unit 的多个实例保留为不同分支，身份为 `semantic_unit_id::instance=N`。不同身份即使几何范围相同也不合并。metadata 中的分数不作为 loss 或梯度权重。
+The inputs are a source image, a target image, and precomputed target semantic metadata. Each picked region with `kept_for_union=true` corresponds to one semantic branch. Multiple instances of the same semantic unit remain separate branches, identified by `semantic_unit_id::instance=N`. Instances with different identities are not merged even when their geometric regions are identical. Metadata scores are not used as loss or gradient weights.
 
-Semantic scope 是 stochastic target view 的空间引导。它可以表示 entity、多实例实体、action/relation participants、attribute owner、scene/context。坐标先按原 target 宽高归一化，再映射到攻击视图网格。
+A semantic scope provides spatial guidance for stochastic target views. It can represent an entity, a multi-instance entity, action/relation participants, an attribute owner, or scene/context. Coordinates are first normalized by the original target width and height, then mapped to the attack-view grid.
 
-Target 使用直接 RGB resize 到 224×224 的图像。每个分支独立通过 torchvision `RandomResizedCrop.get_params` 采样基础裁剪尺寸，面积 `[0.5,0.9]`，宽高比 `[0.75,4/3]`。`tight_jitter` 保留基础尺寸并围绕 scope 中心抖动，幅度为 scope 宽/高的 0.1；`preserve_group` 和 `preserve_participants` 在必要时扩大裁剪范围并约束位置以覆盖 scope；`global_mild` 在该步骤取完整图像。保留原有边界处理以及异常时对同一个 scope 的中心裁剪回退。随后 bicubic resize 回 224。
+The target is directly resized in RGB to 224×224. Each branch independently samples a base crop size with torchvision `RandomResizedCrop.get_params`, using an area range of `[0.5,0.9]` and an aspect-ratio range of `[0.75,4/3]`. `tight_jitter` retains the base size and jitters around the scope center by 0.1 times the scope width/height. `preserve_group` and `preserve_participants` enlarge the crop when necessary and constrain its position to cover the scope. `global_mild` uses the full image at this stage. The original boundary handling and fallback to a center crop of the same scope on exceptions are preserved. The crop is then resized back to 224 with bicubic interpolation.
 
-Target mild augmentation 每个 pair/step 采样一次，并由全部分支和模型共享：面积 `[0.95,1.0]` 的小裁剪、宽高比 `[0.75,4/3]`、概率 0.5 的水平翻转、`[-10°,10°]` 旋转。小裁剪与旋转使用 bilinear，保持原有填充行为。
+Mild target augmentation is sampled once per pair/step and shared by all branches and models: a small crop with area `[0.95,1.0]` and aspect ratio `[0.75,4/3]`, horizontal flipping with probability 0.5, and rotation within `[-10°,10°]`. The small crop and rotation use bilinear interpolation and preserve the original padding behavior.
 
-每个分支独立采样 source RRC，面积 `[0.5,1.0]`，宽高比 `[0.75,4/3]`，bilinear resize 到 224。同一分支的同一 view 供五个模型和全部纳入层使用。逐语义采样种子为 20260508，沿用实例身份混合及 target/source 不同随机流。
+Each branch independently samples a source RRC with area `[0.5,1.0]` and aspect ratio `[0.75,4/3]`, followed by bilinear resizing to 224. The same view for a given branch is shared by all five models and all selected layers. Per-semantic sampling uses seed 20260508 and preserves instance-identity mixing and separate target/source random streams.
 
 ## 2. HWSA — Hierarchy-Wide Semantic Alignment
 
-五个 surrogate 为 B16、B32、G14、DINO、InternVL。设模型实际视觉 block 数为 N，纳入层集合按零基索引计算为：
+The five surrogates are B16, B32, G14, DINO, and InternVL. For a model with N visual blocks, the selected layer indices are zero-based:
 
 ```python
 range(int(N * 0.25), N - 1)
 ```
 
-这里的 hierarchy-wide 指所选范围内的全部层，不表示包括最早四分之一层和最后一层。实际 block 数与纳入层如下：
+Here, hierarchy-wide refers to all layers within the selected range; it excludes the first quarter of layers and the final layer. Actual block counts and selected layers are:
 
-| 模型 | 视觉 blocks | 纳入层索引 | 纳入数 |
+| Model | Visual blocks | Selected layer indices | Selected count |
 |---|---:|---|---:|
 | B16 | 12 | 3–10 | 8 |
 | B32 | 12 | 3–10 | 8 |
@@ -30,34 +30,34 @@ range(int(N * 0.25), N - 1)
 | DINO | 12 | 3–10 | 8 |
 | InternVL | 24 | 6–22 | 17 |
 
-每层第一个 token 用于 CLS alignment，余下所有 token 用于 CFPA。Target 特征在 no-grad 下提取并 detach/clone；source 特征保留到原始扰动的计算图。
+The first token of each layer is used for CLS alignment, and all remaining tokens are used for CFPA. Target features are extracted under no-grad and detached/cloned; source features retain their computation graph back to the original perturbation.
 
 \[
 L_{s,m,l}=0.5\bigl(1-\cos(a_{CLS},b_{CLS})\bigr)+1.5L_{CFPA},\qquad
 L_s=\frac15\sum_m\frac1{|\mathcal L_m|}\sum_{l\in\mathcal L_m}L_{s,m,l}.
 \]
 
-feature 总系数为 1.0。每个模型内等权平均层，五个模型再等权；实际执行按模型外循环、语义内循环，将每次 `L_model/5` 对原扰动的梯度转换为 FP32 后累加到相应分支。
+The overall feature coefficient is 1.0. Layers are averaged with equal weights within each model, then the five models are weighted equally. Execution uses a model outer loop and a semantic inner loop. Each gradient of `L_model/5` with respect to the original perturbation is converted to FP32 and accumulated into the corresponding branch.
 
 ## 3. CFPA — Correspondence-Aware Full-Patch Alignment
 
-对形状相同的 source/target patch 特征构造余弦矩阵：
+For source/target patch features with matching shapes, construct a cosine-similarity matrix:
 
 \[
 C=\operatorname{normalize}(A)\operatorname{normalize}(B)^\top.
 \]
 
-这里使用 `F.normalize(..., dim=-1)` 的默认 epsilon。匹配在 `-C.detach().float()` 的 CPU 数组上调用 SciPy `linear_sum_assignment`；将返回结果按 target 列稳定排序。每个 patch 恰好参与一个匹配。
+Normalization uses the default epsilon of `F.normalize(..., dim=-1)`. Matching calls SciPy `linear_sum_assignment` on the CPU array of `-C.detach().float()`, then stably sorts the returned matches by target column. Every patch participates in exactly one match.
 
 \[
 L_{CFPA}=1-\frac1P\sum_{j=1}^{P}C_{\pi(j),j}.
 \]
 
-计算 loss 时从原 dtype、保留计算图的 C 上 gather 全部匹配 pair，不对 assignment 求导。每个 step/semantic/model/layer 独立求解，不复用 assignment。
+The loss gathers all matched pairs from C in its original dtype while retaining its computation graph; gradients are not taken through the assignment. Each step/semantic/model/layer solves its assignment independently without reusing assignments.
 
 ## 4. Semantic Gradient Optimization
 
-设 `g_s` 是五模型平均 loss 对扰动的梯度。按每个语义的全部 C/H/W 元素进行归一化：
+Let `g_s` be the gradient of the five-model mean loss with respect to the perturbation. Normalize each semantic gradient over all C/H/W elements:
 
 \[
 \widehat g_s=\frac{g_s}{\operatorname{mean}_{C,H,W}|g_s|+10^{-12}},\qquad
@@ -65,31 +65,31 @@ p_s^t=0.9p_s^{t-1}+\widehat g_s^t,\qquad
 g_{semantic}=\frac1K\sum_s p_s^t.
 \]
 
-初始 momentum 为零；实现的第一次状态直接取归一化梯度。所有分支独立存储状态，按 K 等权平均，不对平均后的状态再次归一化。
+Momentum is initially zero; the implementation initializes its first state directly from the normalized gradient. All branches maintain independent states and are averaged with equal weights over K. The averaged state is not normalized again.
 
-**Final global branch** 每步单独计算一次。Target 使用 PIL bicubic 短边 resize 到 224、center crop 224 后转 RGB 的全局输入。Source 使用独立 global RRC（面积 `[0.5,0.9]`，宽高比 `[0.75,4/3]`），所有模型共享这个 view。模型输出按模型输出维度归一化；全局 loss 为负相似度。二维输出先逐特征求和；InternVL 的三维输出按 token 维求和、再按最后一维取均值。五模型 loss 等权，其对 global crop 的梯度累加后再传回原始扰动。Final 梯度不进入语义归一化或 momentum：
+The **Final global branch** is computed separately once per step. Its global target input is resized with PIL bicubic interpolation so that the shorter side is 224, center-cropped to 224, then converted to RGB. The source uses an independent global RRC with area `[0.5,0.9]` and aspect ratio `[0.75,4/3]`, shared by all models. Model outputs are normalized along their output dimension; the global loss is negative similarity. For 2D outputs, similarities are summed over the feature dimension. For InternVL's 3D outputs, they are summed over the token dimension, then averaged over the last dimension. The five model losses are equally weighted. Their gradients with respect to the global crop are accumulated, then propagated back to the original perturbation. The Final gradient does not undergo semantic normalization or momentum:
 
 \[
 g_{total}=g_{Final}+g_{semantic}.
 \]
 
-日志中的 loss 值用于检查；由于逐语义归一化和 momentum，最终更新不等于简单对一个合计标量 loss 做一次 backward。
+Logged loss values are diagnostic. Because of per-semantic normalization and momentum, the final update is not equivalent to a single backward pass through a combined scalar loss.
 
 ## 5. Perturbation Update
 
-在 0–255 像素标度维护扰动，零初始化，迭代 300 步：
+Maintain the perturbation on the 0–255 pixel scale, initialize it to zero, and run 300 iterations:
 
 \[
 \delta_{t+1}=\operatorname{clip}_{[-16,16]}\left(\delta_t-\operatorname{sign}(g_{total})\right).
 \]
 
-即 alpha=1/255、epsilon=16/255，执行 L∞ 投影。迭代层不额外把 `source+delta` 投影到合法像素区间；各 surrogate 预处理仍先做各自的 resize，再 clamp 到 `[0,255]`、除以 255 并 normalize。保存图像时 clamp 到 `[0,1]`，使用 torchvision PNG 保存规则，并重新读取 PNG 验证实际像素 L∞。
+This uses alpha=1/255 and epsilon=16/255 with L∞ projection. The iteration does not additionally project `source+delta` into the valid pixel range. Each surrogate's preprocessing still applies its own resize, clamps to `[0,255]`, divides by 255, and normalizes. Image export clamps to `[0,1]`, follows torchvision PNG saving rules, and reloads the PNG to verify the actual pixel L∞ perturbation.
 
-攻击视图在 t=0…299 全程为 224×224。InternVL 适配器内部保留单个 448×448 tile；其内部尺寸与攻击视图尺寸分别记录。
+Attack views remain 224×224 throughout t=0…299. The InternVL adapter internally retains a single 448×448 tile. The internal resolution and attack-view resolution are recorded separately.
 
 
-## 随机种子与配置
+## Random Seeds and Configuration
 
-`seed: 2023` 控制环境和全局裁剪，`semantic_seed: 20260508` 控制逐语义裁剪。随机流由配对、迭代步和语义身份共同确定；不同分片的执行顺序不会改变采样。默认 CUDA/BF16 后端可能产生浮点舍入差异。
+`seed: 2023` controls the environment and global crops; `semantic_seed: 20260508` controls per-semantic crops. Random streams are determined jointly by pair, iteration step, and semantic identity. Execution order across shards does not change sampling. The default CUDA/BF16 backend may introduce floating-point rounding differences.
 
-`configs/` 指定数据目录、模型路径和运行参数。`src/gast_attack/_defaults.yaml` 保存算法参数和五模型配置，加载器据此检查用户配置。语义采样内部步号从 1 开始，主引擎与日志步号从 0 开始。
+`configs/` specifies data directories, model paths, and runtime parameters. `src/gast_attack/_defaults.yaml` stores algorithm parameters and the five-model configuration used by the loader to validate user configurations. Semantic sampling uses one-based internal step indices, while the main engine and logs use zero-based indices.

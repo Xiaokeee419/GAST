@@ -1,4 +1,4 @@
-"""完成状态必须对应真实图像、完整步数和唯一 pair。"""
+"""Completed status must correspond to a real image, a complete step sequence, and a unique pair."""
 import json
 from pathlib import Path
 import shutil

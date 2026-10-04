@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""准备 GAST 配对图像和语义标注。"""
+"""Prepare paired images and semantic annotations for GAST."""
 from pathlib import Path
 import sys
 

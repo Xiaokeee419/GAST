@@ -1,1 +1,1 @@
-"""GAST 的命令行入口。"""
+"""Command-line entry points for GAST."""

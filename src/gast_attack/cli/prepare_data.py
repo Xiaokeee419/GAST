@@ -1,4 +1,4 @@
-"""按冻结清单从本地图像目录准备 GAST 输入；保持原文件编码。"""
+"""Prepare GAST inputs from local image directories using fixed manifests, preserving the original file encoding."""
 from __future__ import annotations
 
 import argparse
@@ -14,21 +14,21 @@ def prepare_dataset(
     *, config_path: Path, metadata_dir: Path, source_dir: Path, target_dir: Path,
     output_dir: Path, subset: str,
 ) -> dict:
-    """校验本地图像后复制到新目录，拒绝复用或覆盖已有目录。"""
+    """Validate local images and copy them to a new directory; refuse to reuse or overwrite an existing directory."""
     if output_dir.exists():
-        raise FileExistsError(f'数据输出目录已存在：{output_dir}')
+        raise FileExistsError(f'Data output directory already exists: {output_dir}')
     if subset not in ('first100', 'full1000'):
-        raise ValueError('subset 必须是 first100 或 full1000')
+        raise ValueError('subset must be first100 or full1000')
     config = load_config(config_path)
     pairs = read_json(metadata_dir / f'pairs_{subset}.json')
     scopes = read_json(metadata_dir / f'semantic_scopes_{subset}.json')
     if len(pairs) != config['data']['expected_pairs']:
-        raise ValueError('配置 expected_pairs 与所选数据范围不一致')
+        raise ValueError('Configured expected_pairs does not match the selected subset')
     for row in pairs:
         for role, folder in (('source', source_dir), ('target', target_dir)):
             filename = validate_image_filename(row[role])
             if file_sha256(folder / filename) != row[f'{role}_sha256']:
-                raise ValueError(f'{role} 图像摘要不符：{filename}')
+                raise ValueError(f'{role} image checksum mismatch: {filename}')
     output_dir.mkdir(parents=True, exist_ok=False)
     for role, folder in (('source', source_dir), ('target', target_dir)):
         destination = output_dir / config['data'][f'{role}_dir']
@@ -46,7 +46,7 @@ def prepare_dataset(
 
 
 def main(argv: list[str] | None = None) -> int:
-    """准备用户已持有的本地图像；不会访问网络。"""
+    """Prepare images already available locally without accessing the network."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--config', type=Path, required=True)
     parser.add_argument('--metadata-dir', type=Path, required=True)
@@ -60,7 +60,7 @@ def main(argv: list[str] | None = None) -> int:
         source_dir=args.source_dir, target_dir=args.target_dir,
         output_dir=args.output_dir, subset=args.subset,
     )
-    print(f'输入检查通过：{statistics["pair_count"]} pairs，'
+    print(f'Input validation passed: {statistics["pair_count"]} pairs, '
           f'{statistics["final_branch_count"]} semantic branches')
     return 0
 

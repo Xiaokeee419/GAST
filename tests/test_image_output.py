@@ -1,4 +1,4 @@
-"""输出阶段接受 CPU source 与 CUDA delta，并核对实际 PNG 扰动。"""
+"""Verify output handling for a CPU source and CUDA delta, including the actual PNG perturbation."""
 import os
 from pathlib import Path
 import tempfile
@@ -24,7 +24,7 @@ class ImageOutputTests(unittest.TestCase):
 
     @unittest.skipUnless(
         os.environ.get('GAST_TEST_CUDA') == '1' and torch.cuda.is_available(),
-        '需显式启用 CUDA 测试',
+        'CUDA tests must be explicitly enabled',
     )
     def test_mixed_cpu_cuda(self):
         self.check_device('cuda:0')

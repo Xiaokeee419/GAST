@@ -1,4 +1,4 @@
-"""SSC：加载已确认的 target scopes，一个保留实例对应一个分支。"""
+"""SSC: load finalized target scopes with one branch per retained instance."""
 from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
@@ -12,7 +12,7 @@ Crop = tuple[int, int, int, int]
 
 @dataclass(frozen=True)
 class SemanticBranch:
-    """一个保留语义实例；同框但不同身份的实例仍为不同分支。"""
+    """A retained semantic instance; instances with identical boxes but different identities remain separate branches."""
     pair_id: int
     target_name: str
     semantic_id: str
@@ -51,7 +51,7 @@ def load_semantic_scopes(
     metadata_path: str | Path,
     pairs: Sequence[Mapping[str, Any]] | str | Path,
 ) -> dict[int, tuple[SemanticBranch, ...]]:
-    """按精确目标文件名加载语义实例，验证坐标、身份和实例序号。"""
+    """Load semantic instances by exact target filename and validate coordinates, identities, and instance indices."""
     metadata = _load_json(metadata_path)
     pair_rows = _load_json(pairs) if isinstance(pairs, (str, Path)) else pairs
     if not isinstance(metadata, dict):
@@ -135,7 +135,7 @@ def load_semantic_scopes(
 
 
 def summarize_semantic_scopes(catalog: Mapping[int, Sequence[SemanticBranch]]) -> dict[str, Any]:
-    """汇总分支数量与身份一致性，不改变输入顺序或权重。"""
+    """Summarize branch counts and identity consistency without changing input order or weights."""
     if not catalog:
         raise ValueError('semantic catalog is empty')
     pair_ids = sorted((int(value) for value in catalog))

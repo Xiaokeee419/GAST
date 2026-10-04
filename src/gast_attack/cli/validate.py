@@ -1,4 +1,4 @@
-"""离线检查配置、数据和模型目录，不加载模型或执行攻击。"""
+"""Validate config, data, and model directories offline without loading models or running attacks."""
 from __future__ import annotations
 
 import argparse
@@ -13,7 +13,7 @@ from gast_attack.serialization import write_frozen_json
 
 
 def main(argv: list[str] | None = None) -> int:
-    """输出输入检查报告；data-only 可在没有模型权重时使用。"""
+    """Report input validation results; data-only can be used without model weights."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--config', type=Path, required=True)
     parser.add_argument('--data-root', type=Path, required=True)
@@ -28,11 +28,11 @@ def main(argv: list[str] | None = None) -> int:
         from gast_attack.models import resolve_model_path
         version = importlib.metadata.version('transformers')
         if version != '4.52.4':
-            raise RuntimeError('五模型运行需要 transformers==4.52.4')
+            raise RuntimeError('The five-model run requires transformers==4.52.4')
         for spec in config['models']:
             path = resolve_model_path(spec)
             if not (path / 'config.json').is_file() or not any(path.glob('*.safetensors')):
-                raise FileNotFoundError(f'{spec["name"]} 缺少 config.json 或 safetensors 权重')
+                raise FileNotFoundError(f'{spec["name"]} is missing config.json or safetensors weights')
             report['models'][spec['name']] = {
                 'resolved_path': str(path), 'revision': spec['revision'],
                 'expected_layers': spec['expected_layers'],

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""检查数据、配置和本地模型文件。"""
+"""Validate data, configuration, and local model files."""
 from pathlib import Path
 import sys
 

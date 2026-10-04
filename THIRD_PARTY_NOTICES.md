@@ -1,21 +1,21 @@
-# 第三方来源
+# Third-Party Sources
 
 ## M-Attack / M-Attack-V2
 
-本项目参考了 M-Attack 系列的开源实现。语义范围裁剪与逐语义动量代码整理自本项目的语义扩展。
+This project references the open-source implementations in the M-Attack family. Semantic scope cropping and per-semantic momentum code were adapted from this project's semantic extension.
 
-M-Attack-V2 来源快照附带的许可原文见 [MIT 许可文件](third_party/M-Attack-V2-LICENSE.txt)。
+The original license supplied with the M-Attack-V2 source snapshot is preserved in the [MIT license file](third_party/M-Attack-V2-LICENSE.txt).
 
 ## PRAF-Attack
 
-五模型预处理、视觉层范围和全局分支沿用 `BiiiGerrr/PRAF-Attack` 的实现约定，来源版本为 `883f70a84de8a43efbc80cc999f560dab1e7f280`。该来源快照未附 LICENSE，相关代码的公开许可需确认。
+Five-model preprocessing, visual-layer selection, and the global branch follow the implementation conventions in `BiiiGerrr/PRAF-Attack`, based on source revision `883f70a84de8a43efbc80cc999f560dab1e7f280`. That source snapshot did not include a LICENSE file; permission to publicly distribute the relevant code still needs to be confirmed.
 
-## 依赖与权重
+## Dependencies and Weights
 
-张量和图像操作使用 PyTorch / torchvision，模型接口使用 Transformers，精确匹配使用 SciPy。版本见 [requirements.txt](requirements.txt)。
+Tensor and image operations use PyTorch / torchvision, model interfaces use Transformers, and exact matching uses SciPy. See [requirements.txt](requirements.txt) for pinned versions.
 
-模型权重使用各自的许可。InternVL3-1B-hf 包含 Qwen 组件，需同时遵守模型卡中的许可说明。
+Model weights are subject to their respective licenses. InternVL3-1B-hf includes Qwen components; the licensing terms described in its model card also apply.
 
-## 数据
+## Data
 
-源图像来自 NIPS2017，目标图像来自 MSCOCO。图像文件通过 [MPCAttack](https://github.com/LiYuanBoJNU/MPCAttack) 的公开资源包获取，见 [docs/data.md](docs/data.md)。本目录提供配对和语义标注，图像与模型权重需另行准备。
+Source images are from NIPS2017, and target images are from MSCOCO. Image files were obtained through the public resource archive from [MPCAttack](https://github.com/LiYuanBoJNU/MPCAttack); see [docs/data.md](docs/data.md). This directory provides pair manifests and semantic annotations. Images and model weights must be prepared separately.

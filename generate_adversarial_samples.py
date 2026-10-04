@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""生成 GAST 定向对抗样本。"""
+"""Generate targeted adversarial samples with GAST."""
 from pathlib import Path
 import sys
 

@@ -1,6 +1,6 @@
-# 评估输入
+# Evaluation Inputs
 
-先检查生成结果并导出清单：
+First validate the generated outputs and export a manifest:
 
 ```bash
 python check_outputs.py --output-dir outputs/first100 \
@@ -8,7 +8,7 @@ python check_outputs.py --output-dir outputs/first100 \
   --manifest outputs/first100/completed_manifest.json
 ```
 
-每条记录包含样本编号、源图像、目标图像和对抗图像路径：
+Each record contains the sample index and paths to the source, target, and adversarial images:
 
 ```json
 [
@@ -16,6 +16,6 @@ python check_outputs.py --output-dir outputs/first100 \
 ]
 ```
 
-`image` 相对于输出根目录。按 `pair_id` 和目标文件名关联目标 caption、关键词或标签；原配对编号保存在 `input_pairs.json` 的 `pair_index` 中。
+`image` is relative to the output root. Associate target captions, keywords, or labels using `pair_id` and the target filename. The original pair index is stored as `pair_index` in `input_pairs.json`.
 
-评估过程通常分为两步：用 victim 模型生成图像描述，再按指定的关键词匹配或 judge 协议计算指标。此目录提供对抗样本及其清单，尚未提供可独立运行的 victim API 评估脚本。
+Evaluation typically has two stages: generate image descriptions with the victim model, then compute metrics using a specified keyword-matching or judge protocol. This directory provides adversarial samples and their manifests; standalone victim API evaluation scripts are not yet included.

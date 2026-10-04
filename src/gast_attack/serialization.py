@@ -1,4 +1,4 @@
-"""JSON 读取与原子写入。"""
+"""JSON reading and atomic writing."""
 from __future__ import annotations
 
 from typing import Any
@@ -8,12 +8,12 @@ from pathlib import Path
 
 
 def read_json(path: str | Path) -> Any:
-    """读取 UTF-8 JSON。"""
+    """Read UTF-8 JSON."""
     return json.loads(Path(path).read_text(encoding='utf-8'))
 
 
 def write_json_atomic(path: str | Path, value: Any) -> None:
-    """通过同目录临时文件原子替换可更新的状态记录。"""
+    """Atomically replace mutable state records using a temporary file in the same directory."""
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_name(f'.{path.name}.tmp-{os.getpid()}')
@@ -25,7 +25,7 @@ def write_json_atomic(path: str | Path, value: Any) -> None:
 
 
 def write_frozen_json(path: str | Path, value: Any) -> None:
-    """以硬链接原子建立共享配置；并发 shard 只能复用完全相同的内容。"""
+    """Create shared configuration atomically with a hard link; concurrent shards may only reuse identical content."""
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_name(f'.{path.name}.{os.getpid()}.tmp')
@@ -36,6 +36,6 @@ def write_frozen_json(path: str | Path, value: Any) -> None:
             os.link(temporary, path)
         except FileExistsError:
             if read_json(path) != json.loads(payload):
-                raise RuntimeError(f'输出目录已绑定不同配置或数据：{path.name}')
+                raise RuntimeError(f'The output directory is already bound to different configuration or data: {path.name}')
     finally:
         temporary.unlink()

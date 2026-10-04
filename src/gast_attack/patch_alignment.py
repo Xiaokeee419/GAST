@@ -1,4 +1,4 @@
-"""CFPA：detached FP32 cost 上的精确 Hungarian 与全 patch 损失。"""
+"""CFPA: exact Hungarian matching on detached FP32 costs and a loss over all patches."""
 from __future__ import annotations
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -13,9 +13,9 @@ from scipy.optimize import linear_sum_assignment
 def compute_patch_similarity(
     adversarial_patch: torch.Tensor, target_patch: torch.Tensor
 ) -> torch.Tensor:
-    """返回保留计算图的余弦矩阵；solver 使用其 detached FP32 负值。"""
+    """Return a cosine-similarity matrix retaining its computation graph; the solver uses its detached FP32 negative."""
     if adversarial_patch.ndim != 2 or adversarial_patch.shape != target_patch.shape:
-        raise ValueError('CFPA 要求形状一致的 [P,D] patch 特征')
+        raise ValueError('CFPA requires patch features with matching [P,D] shapes')
     return F.normalize(adversarial_patch, dim=-1) @ F.normalize(
         target_patch, dim=-1
     ).transpose(0, 1)
@@ -24,13 +24,13 @@ def compute_patch_similarity(
 def compute_full_patch_alignment_loss(
     matrix: torch.Tensor, source_indices: torch.Tensor, target_indices: torch.Tensor
 ) -> torch.Tensor:
-    """用原 dtype、原计算图上的全部匹配 pair 求均值。"""
+    """Average all matched pairs using the original dtype and computation graph."""
     return 1.0 - matrix[source_indices, target_indices].mean()
 
 
 @dataclass
 class PatchAssignments:
-    """每层完整一对一匹配及可选的 CPU 诊断记录。"""
+    """Complete one-to-one matching for each layer with optional CPU diagnostics."""
     source_indices: torch.Tensor
     target_indices: torch.Tensor
     source_indices_cpu: np.ndarray
@@ -42,11 +42,11 @@ class PatchAssignments:
 
 
 def solve_hungarian_assignment(matrix: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
-    """最大化相似度总和，并按 target 列的稳定顺序返回完整匹配。"""
+    """Maximize total similarity and return complete matches in stable target-column order."""
     if matrix.ndim != 2 or matrix.shape[0] != matrix.shape[1] or matrix.size == 0:
-        raise ValueError(f'Hungarian 要求非空方阵，实际={matrix.shape}')
+        raise ValueError(f'Hungarian matching requires a nonempty square matrix; got {matrix.shape}')
     if not np.isfinite(matrix).all():
-        raise FloatingPointError('Hungarian similarity matrix 含 NaN/Inf')
+        raise FloatingPointError('Hungarian similarity matrix contains NaN/Inf')
     patch_count = int(matrix.shape[0])
     (row_ind, col_ind) = linear_sum_assignment(-matrix)
     order = np.argsort(col_ind, kind='stable')
@@ -54,23 +54,23 @@ def solve_hungarian_assignment(matrix: np.ndarray) -> tuple[np.ndarray, np.ndarr
     cols = np.asarray(col_ind, dtype=np.int64)[order]
     expected = np.arange(patch_count, dtype=np.int64)
     if not np.array_equal(cols, expected):
-        raise RuntimeError('Hungarian target columns 未形成 0..Q-1 一一覆盖')
+        raise RuntimeError('Hungarian target columns do not cover 0..Q-1 exactly once')
     if np.unique(rows).size != patch_count or np.unique(cols).size != patch_count:
-        raise RuntimeError('Hungarian assignment 不是严格一一对应')
+        raise RuntimeError('Hungarian assignment is not strictly one-to-one')
     assignment_total = float(matrix[rows, cols].sum())
     diagonal_total = float(np.diagonal(matrix).sum())
     tolerance = 1e-05 * max(1, patch_count)
     if assignment_total + tolerance < diagonal_total:
-        raise RuntimeError(f'Hungarian total 低于合法 diagonal：{assignment_total} < {diagonal_total}')
+        raise RuntimeError(f'Hungarian total is lower than the valid diagonal total: {assignment_total} < {diagonal_total}')
     return (rows, cols)
 
 
 class HungarianMatcher:
-    """在线程池中独立求解各层精确匹配；不复用历史 assignment。"""
+    """Solve exact matching independently for each layer in a thread pool without reusing previous assignments."""
 
     def __init__(self, workers: int) -> None:
         if workers <= 0:
-            raise ValueError('workers 必须为正')
+            raise ValueError('workers must be positive')
         self.workers = int(workers)
         self.executor = ThreadPoolExecutor(
             max_workers=self.workers,
@@ -112,16 +112,16 @@ class HungarianMatcher:
         keep_cpu_matrices: bool=False,
         profile_sync: bool=False,
     ) -> PatchAssignments:
-        """批量求解同一模型的各层矩阵；输入矩阵保留原计算图。"""
+        """Solve layer matrices for one model as a batch; input matrices retain their original computation graphs."""
         if not matrices:
-            raise ValueError('matrices 不能为空')
+            raise ValueError('matrices must not be empty')
         shape = tuple(matrices[0].shape)
         if len(shape) != 2 or shape[0] != shape[1]:
-            raise ValueError(f'Hungarian 要求方阵，实际={shape}')
+            raise ValueError(f'Hungarian matching requires square matrices; got {shape}')
         if any((tuple(matrix.shape) != shape for matrix in matrices)):
-            raise RuntimeError('同模型 视觉层 similarity matrix shape 不一致')
+            raise RuntimeError('Similarity-matrix shapes differ across visual layers of the same model')
         if any(matrix.device != matrices[0].device for matrix in matrices):
-            raise RuntimeError('矩阵设备不一致')
+            raise RuntimeError('Matrix devices do not match')
         (layer_count, patch_count) = (len(matrices), int(shape[0]))
         cpu_buffer = self._matrix_buffer(layer_count, patch_count)
         transfer_started = time.perf_counter()
@@ -157,11 +157,11 @@ class HungarianMatcher:
         )
 
     def close(self) -> None:
-        """等待并释放本匹配器的工作线程。"""
+        """Wait for and release this matcher's worker threads."""
         self.executor.shutdown(wait=True, cancel_futures=False)
 
     def provenance(self) -> dict[str, Any]:
-        """返回求解器与传输策略的描述。"""
+        """Return a description of the solver and transfer strategy."""
         return {
             'solver': 'scipy.optimize.linear_sum_assignment',
             'cost': 'negative detached float32 cosine similarity',

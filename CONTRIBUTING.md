@@ -1,14 +1,14 @@
-# 开发
+# Development
 
-算法代码位于 `src/gast_attack/`，根目录脚本调用 `src/gast_attack/cli/` 中的入口。函数和模块使用 `snake_case`，类使用 `PascalCase`，公共函数保留类型标注。
+Algorithm implementations are in `src/gast_attack/`. Root-level scripts call the entry points in `src/gast_attack/cli/`. Use `snake_case` for functions and modules, `PascalCase` for classes, and retain type annotations on public functions.
 
-运行 CPU 测试：
+Run the CPU tests:
 
 ```bash
 CUDA_VISIBLE_DEVICES='' OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=src \
   python -m unittest discover -s tests -v
 ```
 
-`GAST_DATA_ROOT` 指向已准备的 Full1000 数据目录时会额外检查完整输入。CUDA 测试需设置 `GAST_TEST_CUDA=1`。
+When `GAST_DATA_ROOT` points to a prepared Full1000 data directory, the tests also validate the complete input set. Set `GAST_TEST_CUDA=1` to enable CUDA tests.
 
-修改算法时请检查损失、梯度和采样行为；修改数据读取时请保留 `index` 与 `pair_index` 的区别。相关定义见 [algorithm.md](docs/algorithm.md) 和 [data.md](docs/data.md)。
+When changing the algorithm, check losses, gradients, and sampling behavior. When changing data loading, preserve the distinction between `index` and `pair_index`. See [algorithm.md](docs/algorithm.md) and [data.md](docs/data.md) for the relevant definitions.

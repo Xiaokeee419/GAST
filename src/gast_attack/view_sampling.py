@@ -1,4 +1,4 @@
-"""SSC 的独立 target/source 视图及共享 target mild 变换。"""
+"""Independent SSC target/source views and shared mild target transforms."""
 from __future__ import annotations
 from dataclasses import dataclass, asdict
 import math
@@ -15,7 +15,7 @@ from .randomness import derive_seed
 def sample_global_crop_schedule(
     pair_id: int, seed: int, steps: int, scale: Sequence[float], ratio: Sequence[float]
 ) -> list[dict[str, int]]:
-    """Final 的独立 RRC 序列；pair 身份固定后不受 shard 和运行顺序影响。"""
+    """An independent RRC sequence for the Final branch, invariant to sharding and execution order for a fixed pair identity."""
     schedule = []
     for step in range(steps):
         params = sample_random_crop_params(
@@ -90,7 +90,7 @@ def sample_scope_guided_crop(
     jitter_ratio: float,
     rng: random.Random | None = None,
 ) -> tuple[int, int, int, int]:
-    """保持基础裁剪尺寸或扩大范围，按 scope 策略采样目标裁剪。"""
+    """Sample a target crop according to the scope policy, retaining the base crop size or expanding its extent."""
     (_, _, base_h, base_w) = base_param
     policy = str(candidate.get('crop_policy') or 'tight_jitter').strip().lower()
     if policy == 'global_mild':
@@ -131,7 +131,7 @@ def sample_scope_guided_crop(
 
 @dataclass(frozen=True)
 class SemanticView:
-    """一个语义分支在指定迭代步的独立 source/target 裁剪记录。"""
+    """Independent source/target crop records for one semantic branch at a specified iteration step."""
     pair_id: int
     step: int
     semantic_id: str
@@ -145,7 +145,7 @@ class SemanticView:
     target_sampler_fallback_used: bool
 
     def to_dict(self) -> dict[str, Any]:
-        """返回可序列化的视图来源记录。"""
+        """Return serializable view provenance records."""
         return asdict(self)
 
 
@@ -197,7 +197,7 @@ def sample_random_crop_params(
     ratio: tuple[float, float],
     seed: int,
 ) -> Crop:
-    """使用局部 Torch 随机状态采样 RRC，保持调用者随机状态。"""
+    """Sample RRC using a local Torch RNG state while preserving the caller's RNG state."""
     (height, width) = _image_hw(image_size)
     if len(scale) != 2 or len(ratio) != 2:
         raise ValueError('scale and ratio must each contain two values')
@@ -224,10 +224,10 @@ def sample_semantic_views(
     crop_ratio: tuple[float, float]=(0.75, 4.0 / 3.0),
     target_jitter_ratio: float=0.1,
 ) -> tuple[SemanticView, ...]:
-    """按语义身份派生独立的 source 与 target 裁剪，step 从 1 开始。"""
+    """Derive independent source and target crops from semantic identity, with one-based steps."""
     values = tuple(semantics)
     if not values:
-        raise ValueError('视图采样 requires at least one semantic')
+        raise ValueError('View sampling requires at least one semantic branch')
     if step <= 0:
         raise ValueError('step must be a positive 1-based integer')
     (height, width) = _image_hw(image_size)
@@ -302,7 +302,7 @@ def resize_crop_batch(
     *,
     interpolation: InterpolationMode=InterpolationMode.BILINEAR,
 ) -> Tensor:
-    """逐行可微裁剪并 resize；每个 BCHW 行对应一个裁剪框。"""
+    """Apply differentiable cropping and resizing per row, with one crop box for each BCHW row."""
     if images.ndim != 4 or len(crops) != int(images.shape[0]):
         raise ValueError('row-wise crop requires one crop for each BCHW row')
     (height, width) = (int(images.shape[-2]), int(images.shape[-1]))
@@ -365,7 +365,7 @@ def sample_target_augmentation(
     flip_prob: float,
     rotation_degrees: float,
 ) -> dict[str, Any]:
-    """为一个配对的所有语义分支生成共享的轻度增强计划。"""
+    """Generate a shared mild augmentation plan for all semantic branches of a pair."""
     (height, width) = image_size
     rng = random.Random(derive_seed(base_seed, int(batch_identity), step, stream=1))
     return {
@@ -376,7 +376,7 @@ def sample_target_augmentation(
 
 
 def apply_target_augmentation(views: Tensor, plan: Mapping[str, Any]) -> Tensor:
-    """按固定顺序应用共享的小裁剪、翻转和旋转。"""
+    """Apply the shared mild crop, flip, and rotation in a fixed order."""
     output = []
     (height, width) = (int(views.shape[-2]), int(views.shape[-1]))
     for view in views:

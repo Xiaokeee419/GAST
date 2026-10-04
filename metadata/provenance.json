@@ -4,7 +4,7 @@
   "full1000_branches": 3834,
   "first100_pairs": 100,
   "first100_branches": 441,
-  "transformation": "仅保留运行需要的字段；保留实例顺序、身份、坐标和裁剪策略。图像与模型权重不随代码提供。",
+  "transformation": "Retain only fields required at runtime, preserving instance order, identities, coordinates, and crop policies. Images and model weights are not distributed with the code.",
   "annotation_source": "GAST_MATTACK_ANYATTACK_PRAF_ALL1000_20260920/GAST/annotations/semantic_scopes.json",
   "annotation_source_sha256": "c0d6819da962d0607da41c9576e64d94211f5089e8b89e8d6152cf07d21340af",
   "first100_annotation_source_sha256": "1ad94deb2efafe56f7949ee8d8616829e460d64df1004297d5793b9b09273414",

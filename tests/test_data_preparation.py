@@ -1,4 +1,4 @@
-"""使用临时构造图像验证输入准备、摘要校验和输出保护。"""
+"""Verify input preparation, checksum validation, and output protection using temporary synthetic images."""
 from __future__ import annotations
 from pathlib import Path
 import tempfile
@@ -42,7 +42,7 @@ class DataPreparationTests(unittest.TestCase):
                 'candidate_instance': 0,
                 'kept_for_union': True,
                 'box': [10, 10, 100, 100],
-                'label': '对象',
+                'label': 'object',
                 'semantic_type': 'entity',
                 'crop_policy': 'tight_jitter',
             }],

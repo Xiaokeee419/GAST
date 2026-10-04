@@ -1,4 +1,4 @@
-"""GAST 的逐 pair 攻击：SSC → HWSA/CFPA → 逐语义 momentum，加一次 Final。"""
+"""Per-pair GAST attack: SSC -> HWSA/CFPA -> per-semantic momentum, plus one Final branch."""
 from __future__ import annotations
 
 from typing import Any, Sequence, TYPE_CHECKING
@@ -51,12 +51,12 @@ class AttackStepResult:
 def projected_sign_step(
     delta: torch.Tensor, total_gradient: torch.Tensor, alpha: float, epsilon: float
 ) -> torch.Tensor:
-    """在 0–255 标度执行梯度下降符号步，并投影到 L∞ 扰动约束。"""
+    """Take a signed gradient-descent step on the 0-255 scale and project onto the L-infinity perturbation constraint."""
     return torch.clamp(delta.detach() - alpha * total_gradient.detach().sign(), -epsilon, epsilon)
 
 
 class GASTAttack:
-    """对一组配对维护五模型特征、独立语义动量和逐步扰动更新。"""
+    """Maintain five-model features, independent semantic momentum, and per-step perturbation updates for an image pair."""
     def __init__(
         self, *, models: Sequence[VisualSurrogate], pair_id: int,
         source: torch.Tensor, global_target: torch.Tensor, semantic_target: torch.Tensor,
@@ -70,12 +70,12 @@ class GASTAttack:
         self.device = torch.device(device)
         if self.model_count != int(expected_model_count) or self.model_count <= 0:
             raise ValueError(
-                f'GAST surrogate 数量不符：expected={expected_model_count}, '
+                f'GAST surrogate count mismatch: expected={expected_model_count}, '
                 f'observed={self.model_count}')
         if source.shape != (1, 3, 224, 224):
-            raise ValueError('GAST 要求单张 RGB 224×224 source')
+            raise ValueError('GAST requires a single RGB 224x224 source image')
         if global_target.shape != source.shape or semantic_target.shape != source.shape or not semantics:
-            raise ValueError('target 形状或语义分支无效')
+            raise ValueError('Invalid target shape or semantic branches')
         self.source, self.global_target, self.semantic_target = (
             value.to(device) for value in (source, global_target, semantic_target))
         self.semantics = tuple(semantics)
@@ -96,7 +96,7 @@ class GASTAttack:
     def compute_global_final_gradient(
         self, delta: torch.Tensor, step: int
     ) -> tuple[torch.Tensor, torch.Tensor, list[float]]:
-        """计算一次全局分支，按模型原顺序累加传回扰动的梯度。"""
+        """Compute the global branch once and accumulate gradients back to the perturbation in the original model order."""
         if self.final_target_features is None:
             self.final_target_features = {}
             with torch.no_grad():
@@ -125,7 +125,7 @@ class GASTAttack:
     def sample_semantic_target_views(
         self, step: int
     ) -> tuple[tuple[SemanticView, ...], torch.Tensor, dict[str, Any]]:
-        """采样逐语义视图，并对所有 target 分支应用共享增强计划。"""
+        """Sample per-semantic views and apply a shared augmentation plan to all target branches."""
         view = self.config['views']
         records = sample_semantic_views(
             self.semantics, base_seed=int(self.config['semantic_seed']), pair_id=self.pair_id,
@@ -143,9 +143,9 @@ class GASTAttack:
     def step(
         self, delta: torch.Tensor, step: int, *, capture_details: bool = False
     ) -> AttackStepResult:
-        """执行一个零基迭代步；返回扰动、梯度、裁剪记录与诊断量。"""
+        """Run a zero-based iteration step and return the perturbation, gradients, crop records, and diagnostics."""
         if not 0 <= int(step) < int(self.config['attack']['steps']):
-            raise ValueError('step 越界')
+            raise ValueError('Step out of range')
         started = time.perf_counter()
         leaf = delta.detach().clone().to(self.device).requires_grad_(True)
         final_gradient, global_crop, final_losses = self.compute_global_final_gradient(leaf, step)
@@ -175,7 +175,7 @@ class GASTAttack:
                     local,
                 )).detach().float().cpu()
                 if not torch.isfinite(values).all():
-                    raise FloatingPointError('HWSA/CFPA loss 非有限')
+                    raise FloatingPointError('Non-finite HWSA/CFPA loss')
                 losses[s] += float(values[1])
                 gradient = torch.autograd.grad(contribution, leaf)[0].float()
                 raw[s].add_(gradient.detach())
@@ -196,7 +196,7 @@ class GASTAttack:
         norms = [float(value.norm().detach().cpu()) for value in (final_gradient, semantic_gradient, total)]
         raw_norms = [float(row.norm().cpu()) for row in raw_stack]
         if any(not math.isfinite(v) or v <= 0 for v in norms + raw_norms):
-            raise FloatingPointError('出现非有限或零梯度')
+            raise FloatingPointError('Encountered non-finite or zero gradients')
         attack = self.config['attack']
         updated = projected_sign_step(
             leaf,
@@ -206,7 +206,7 @@ class GASTAttack:
         )
         linf = float(updated.abs().max().cpu())
         if linf > float(attack['epsilon_255']) + 1e-6:
-            raise RuntimeError('L∞ 投影超界')
+            raise RuntimeError('L-infinity projection exceeded the perturbation bound')
         metrics = {
             'pair_id': self.pair_id, 'step': int(step), 'view_resolution': 224,
             'semantic_count': len(records), 'layers_per_model': {m.label: len(self.selections[i]) for i, m in enumerate(self.models)},
@@ -224,7 +224,7 @@ class GASTAttack:
                           mild, metrics, details)
 
     def close(self) -> None:
-        """释放匹配线程和模型 hooks，清空当前配对的动量与缓存。"""
+        """Release matching threads and model hooks, and clear momentum and caches for the current pair."""
         self.matcher.close()
         for model in self.models:
             self._clear_model_features(model)

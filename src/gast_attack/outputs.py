@@ -1,4 +1,4 @@
-"""检查输出身份、图像和完整迭代记录。"""
+"""Validate output identities, images, and complete iteration records."""
 from __future__ import annotations
 from collections import Counter
 import json
@@ -10,9 +10,9 @@ from .serialization import read_json
 def check_output_completeness(
     output_dir: str | Path, pair_start: int, pair_end: int
 ) -> tuple[dict, list[dict]]:
-    """返回完整性报告与按样本编号排序的图像清单。"""
+    """Return a completeness report and an image manifest sorted by sample index."""
     if pair_start < 0 or pair_end < pair_start:
-        raise ValueError('pair 范围无效')
+        raise ValueError('Invalid pair range')
     root = Path(output_dir)
     expected = set(range(pair_start, pair_end + 1))
     counts, completed, failed, invalid, manifest = Counter(), set(), set(), [], []
@@ -23,38 +23,38 @@ def check_output_completeness(
             row = read_json(path)
             pair_id = row['pair_id']
             if isinstance(pair_id, bool) or not isinstance(pair_id, int):
-                raise ValueError('pair_id 必须为整数')
+                raise ValueError('pair_id must be an integer')
             counts[pair_id] += 1
             if row['status'] == 'failed':
                 failed.add(pair_id)
             if row['status'] == 'completed':
                 if not isinstance(row['image'], str) or Path(row['image']).name != row['image']:
-                    raise ValueError('图像引用必须为当前 pair 目录中的文件名')
+                    raise ValueError('Image references must be filenames within the current pair directory')
                 image = path.parent / row['image']
                 if not image.is_file() or image.stat().st_size == 0:
-                    raise ValueError('完成状态缺少图像')
+                    raise ValueError('Completed status is missing its image')
                 with Image.open(image) as pixels:
                     if pixels.format != 'PNG' or pixels.size != (224,224) or pixels.mode != 'RGB':
-                        raise ValueError('输出不是 RGB 224×224 PNG')
+                        raise ValueError('Output is not an RGB 224x224 PNG')
                     pixels.verify()
                 if config is None or row['steps_completed'] != config['attack']['steps']:
-                    raise ValueError('steps 与配置不一致')
+                    raise ValueError('steps does not match the configuration')
                 with (path.parent / 'steps.jsonl').open(encoding='utf-8') as handle:
                     step_rows = [json.loads(line) for line in handle if line.strip()]
                 if [r['step'] for r in step_rows] != list(range(config['attack']['steps'])) or any(r['pair_id'] != pair_id for r in step_rows):
-                    raise ValueError('逐步日志不完整、重复或混入其他 pair')
+                    raise ValueError('Step logs are incomplete, duplicated, or contain records from other pairs')
                 if pairs is None or not 0 <= pair_id < len(pairs) or any(row[key] != pairs[pair_id][key] for key in ('source', 'target')):
-                    raise ValueError('pair 身份与输入 manifest 不一致')
+                    raise ValueError('Pair identity does not match the input manifest')
                 if 'pair_index' in pairs[pair_id]:
                     rng_pair_id = pairs[pair_id]['pair_index']
                     if row.get('rng_pair_id') != rng_pair_id or any(
                         r.get('rng_pair_id') != rng_pair_id for r in step_rows
                     ):
-                        raise ValueError('随机流身份与输入 manifest 不一致')
+                        raise ValueError('Random-stream identity does not match the input manifest')
                 if (path.parent / row['config_ref']).resolve() != (root / 'effective_config.json').resolve():
-                    raise ValueError('配置引用不一致')
+                    raise ValueError('Configuration references do not match')
                 if not 0 <= row['saved_linf_255'] <= config['attack']['epsilon_255']:
-                    raise ValueError('L∞ 记录越界')
+                    raise ValueError('Recorded L-infinity perturbation exceeds the bound')
                 completed.add(pair_id)
                 if pair_id in expected:
                     manifest.append({

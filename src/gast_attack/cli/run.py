@@ -1,4 +1,4 @@
-"""运行原五模型 GAST；pair-start 和 pair-end 均为包含端点的样本编号。"""
+"""Run the original five-model GAST method; pair-start and pair-end are inclusive sample indices."""
 from __future__ import annotations
 
 import argparse
@@ -25,7 +25,7 @@ from gast_attack.view_sampling import sample_global_crop_schedule  # noqa: E402
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
-    """解析源码入口与安装入口共享的命令行参数。"""
+    """Parse command-line arguments shared by the source and installed entry points."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--config', type=Path, required=True)
     parser.add_argument('--data-root', type=Path, required=True)
@@ -33,23 +33,23 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument('--pair-start', type=int, required=True)
     parser.add_argument('--pair-end', type=int, required=True)
     parser.add_argument('--device', default='cuda:0')
-    parser.add_argument('--seed', type=int, help='模型/Final 随机种子；semantic_seed 由配置单独指定')
+    parser.add_argument('--seed', type=int, help='Random seed for models and the Final branch; semantic_seed is specified separately in the config')
     return parser.parse_args(argv)
 
 
 def run_shard(args: argparse.Namespace) -> None:
-    """运行连续样本范围，冻结输入并按样本记录完整输出。"""
+    """Run a contiguous sample range with fixed inputs and record complete outputs for each sample."""
     config = load_config(args.config)
     if args.seed is not None:
         if not 0 <= args.seed < 2**32:
-            raise ValueError('seed 必须在 [0, 2**32) 内')
+            raise ValueError('seed must be in [0, 2**32)')
         config['seed'] = args.seed
     seed_environment(config['seed'], config['runtime']['torch_threads'])
     pairs, scopes, stats = load_dataset(args.data_root, config)
     if not 0 <= args.pair_start <= args.pair_end < len(pairs):
-        raise ValueError('pair 范围无效；两个端点均包含')
+        raise ValueError('Invalid pair range; both endpoints are inclusive')
     if not args.device.startswith('cuda') or not torch.cuda.is_available():
-        raise RuntimeError('正式攻击需要可用 CUDA')
+        raise RuntimeError('The full attack requires an available CUDA device')
     torch.cuda.set_device(torch.device(args.device))
     args.output_dir.mkdir(parents=True, exist_ok=True)
     write_frozen_json(args.output_dir / 'effective_config.json', config)
@@ -79,9 +79,9 @@ def run_shard(args: argparse.Namespace) -> None:
                 status = read_json(pair_dir / 'status.json') if (pair_dir / 'status.json').is_file() else {}
                 if status.get('status') == 'completed' and check_output_completeness(args.output_dir, pair_id, pair_id)[0]['complete']:
                     skipped.append(pair_id)
-                    print(f'pair {pair_id} 已完成，保留输出', flush=True)
+                    print(f'pair {pair_id} is complete; preserving its outputs', flush=True)
                     continue
-                raise RuntimeError(f'pair {pair_id} 存在运行中、失败或不完整输出；保留原文件，请使用新的输出目录或先归档该 pair')
+                raise RuntimeError(f'pair {pair_id} has running, failed, or incomplete outputs; existing files are preserved. Use a new output directory or archive this pair first')
             state = {'pair_id': pair_id, 'rng_pair_id': rng_pair_id, 'source': pair['source'], 'target': pair['target'],
                      'config_ref': '../../effective_config.json', 'run_id': run_id, 'status': 'running'}
             write_json_atomic(pair_dir / 'status.json', state)
@@ -139,7 +139,7 @@ def run_shard(args: argparse.Namespace) -> None:
 
 
 def main(argv: list[str] | None = None) -> int:
-    """解析命令行并运行指定分片。"""
+    """Parse the command line and run the specified shard."""
     run_shard(parse_args(argv))
     return 0
 
