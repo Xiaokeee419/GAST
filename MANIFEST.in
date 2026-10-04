@@ -1,0 +1,7 @@
+include README.md CONTRIBUTING.md requirements.txt THIRD_PARTY_NOTICES.md
+include generate_adversarial_samples.py prepare_data.py validate_setup.py check_outputs.py
+recursive-include docs *.md
+recursive-include configs *.yaml
+recursive-include metadata *.json
+recursive-include third_party *.txt
+recursive-include tests *.py

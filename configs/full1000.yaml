@@ -1,0 +1,67 @@
+method: GAST
+seed: 2023
+semantic_seed: 20260508
+attack:
+  steps: 300
+  alpha_255: 1.0
+  epsilon_255: 16.0
+  resolution: 224
+loss:
+  cls: 0.5
+  cfpa: 1.5
+  feature: 1.0
+optimization:
+  normalization_epsilon: 1.0e-12
+  momentum: 0.9
+views:
+  target_scale: [0.5, 0.9]
+  source_scale: [0.5, 1.0]
+  ratio: [0.75, 1.3333333333333333]
+  target_jitter: 0.1
+  mild_scale: [0.95, 1.0]
+  mild_ratio: [0.75, 1.3333333333333333]
+  mild_flip_probability: 0.5
+  mild_rotation_degrees: 10.0
+  global_scale: [0.5, 0.9]
+  global_ratio: [0.75, 1.3333333333333333]
+runtime:
+  hungarian_workers: 8
+  torch_threads: 4
+  checkpoint_steps: [0, 99, 100, 199, 200, 299]
+data:
+  pairs: pairs.json
+  semantic_scopes: semantic_scopes.json
+  source_dir: source
+  target_dir: target
+  expected_pairs: 1000
+models:
+  - name: B16
+    kind: clip
+    identifier: openai/clip-vit-base-patch16
+    revision: 57c216476eefef5ab752ec549e440a49ae4ae5f3
+    path: null
+    expected_layers: 8
+  - name: B32
+    kind: clip
+    identifier: openai/clip-vit-base-patch32
+    revision: 3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268
+    path: null
+    expected_layers: 8
+  - name: G14
+    kind: clip
+    identifier: laion/CLIP-ViT-G-14-laion2B-s12B-b42K
+    revision: 4b0305adc6802b2632e11cbe6606a9bdd43d35c9
+    path: null
+    expected_layers: 29
+  - name: DINO
+    kind: dinov2
+    identifier: facebook/dinov2-base
+    revision: f9e44c814b77203eaa57a6bdbbd535f21ede1415
+    path: null
+    expected_layers: 8
+  - name: InternVL
+    kind: internvl
+    identifier: OpenGVLab/InternVL3-1B-hf
+    revision: 014c0583a0d4bedf29fbe2dbff4f865eb998e171
+    path: null
+    expected_layers: 17

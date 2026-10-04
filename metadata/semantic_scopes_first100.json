@@ -1,0 +1,7176 @@
+{
+  "0.jpg": {
+    "image_size": [
+      478,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "0_dog_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          71,
+          5,
+          477,
+          502
+        ],
+        "label": "dog",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "0_hand_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          433,
+          477,
+          639
+        ],
+        "label": "hand",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "0_bite_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          0,
+          478,
+          640
+        ],
+        "label": "bite",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "1.jpg": {
+    "image_size": [
+      640,
+      428
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 9,
+    "picked": [
+      {
+        "semantic_unit_id": "1_skiers_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          102,
+          78,
+          211,
+          415
+        ],
+        "label": "skiers",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "1_skiers_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          216,
+          73,
+          320,
+          319
+        ],
+        "label": "skiers",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "1_skiers_0",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          446,
+          87,
+          590,
+          426
+        ],
+        "label": "skiers",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "1_skiers_0",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          304,
+          101,
+          395,
+          278
+        ],
+        "label": "skiers",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "1_backpacks_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          39,
+          56,
+          136,
+          254
+        ],
+        "label": "backpacks",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "1_ski_poles_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          188,
+          144,
+          228,
+          427
+        ],
+        "label": "ski poles",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "1_ski_poles_2",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          377,
+          192,
+          461,
+          399
+        ],
+        "label": "ski poles",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "1_ski_poles_2",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          555,
+          204,
+          569,
+          426
+        ],
+        "label": "ski poles",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "1_snow_3",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          18,
+          638,
+          426
+        ],
+        "label": "snow",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "2.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "2_cats_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          51,
+          200,
+          231,
+          294
+        ],
+        "label": "cats",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "2_cats_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          527,
+          169,
+          614,
+          287
+        ],
+        "label": "cats",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "2_man_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          144,
+          226,
+          637,
+          415
+        ],
+        "label": "man",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "2_sleep_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          105,
+          211,
+          640,
+          430
+        ],
+        "label": "sleep",
+        "semantic_type": "state_action",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "3.jpg": {
+    "image_size": [
+      427,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 2,
+    "picked": [
+      {
+        "semantic_unit_id": "3_scissors_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          145,
+          36,
+          347,
+          542
+        ],
+        "label": "scissors",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "3_rust_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          145,
+          36,
+          347,
+          542
+        ],
+        "label": "rust",
+        "semantic_type": "attribute",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "4.jpg": {
+    "image_size": [
+      640,
+      383
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "4_cat_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          231,
+          111,
+          437,
+          382
+        ],
+        "label": "cat",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "4_chair_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          212,
+          0,
+          476,
+          382
+        ],
+        "label": "chair",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "4_table_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          141,
+          351,
+          382
+        ],
+        "label": "table",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "4_table_2",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          486,
+          3,
+          638,
+          109
+        ],
+        "label": "table",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "5.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 13,
+    "picked": [
+      {
+        "semantic_unit_id": "5_donuts_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          144,
+          267,
+          321,
+          434
+        ],
+        "label": "donuts",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "5_donuts_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          329,
+          118,
+          444,
+          208
+        ],
+        "label": "donuts",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "5_donuts_0",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          374,
+          277,
+          540,
+          439
+        ],
+        "label": "donuts",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "5_donuts_0",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          211,
+          122,
+          315,
+          195
+        ],
+        "label": "donuts",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "5_pastries_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          144,
+          267,
+          320,
+          434
+        ],
+        "label": "pastries",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "5_pastries_1",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          391,
+          363,
+          469,
+          439
+        ],
+        "label": "pastries",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "5_pastries_1",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          464,
+          356,
+          539,
+          434
+        ],
+        "label": "pastries",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "5_pastries_1",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          212,
+          122,
+          315,
+          195
+        ],
+        "label": "pastries",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "5_pastries_1",
+        "candidate_instance": 4,
+        "kept_for_union": true,
+        "box": [
+          376,
+          324,
+          429,
+          377
+        ],
+        "label": "pastries",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "5_pastries_1",
+        "candidate_instance": 5,
+        "kept_for_union": true,
+        "box": [
+          375,
+          279,
+          439,
+          328
+        ],
+        "label": "pastries",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "5_pastries_1",
+        "candidate_instance": 6,
+        "kept_for_union": true,
+        "box": [
+          437,
+          279,
+          497,
+          344
+        ],
+        "label": "pastries",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "5_pastries_1",
+        "candidate_instance": 7,
+        "kept_for_union": true,
+        "box": [
+          328,
+          118,
+          444,
+          208
+        ],
+        "label": "pastries",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "5_pastries_1",
+        "candidate_instance": 8,
+        "kept_for_union": true,
+        "box": [
+          427,
+          327,
+          478,
+          376
+        ],
+        "label": "pastries",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "6.jpg": {
+    "image_size": [
+      334,
+      500
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "6_elephant_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          53,
+          181,
+          215,
+          481
+        ],
+        "label": "elephant",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "6_people_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          67,
+          43,
+          260,
+          201
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "6_ride_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          36,
+          8,
+          277,
+          500
+        ],
+        "label": "ride",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "7.jpg": {
+    "image_size": [
+      427,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "7_church_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          87,
+          69,
+          272,
+          532
+        ],
+        "label": "church",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "7_street_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          448,
+          427,
+          640
+        ],
+        "label": "street",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      },
+      {
+        "semantic_unit_id": "7_review1000_1_street_buildings",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          239,
+          176,
+          427,
+          640
+        ],
+        "label": "street buildings",
+        "semantic_type": "scene_context",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "8.jpg": {
+    "image_size": [
+      480,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "8_market_stall_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          90,
+          186,
+          478,
+          638
+        ],
+        "label": "market stall",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      },
+      {
+        "semantic_unit_id": "8_apples_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          107,
+          407,
+          466,
+          629
+        ],
+        "label": "apples",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "8_people_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          183,
+          478,
+          630
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "9.jpg": {
+    "image_size": [
+      640,
+      360
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 5,
+    "picked": [
+      {
+        "semantic_unit_id": "9_dogs_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          158,
+          56,
+          398,
+          262
+        ],
+        "label": "dogs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "9_dogs_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          366,
+          25,
+          591,
+          272
+        ],
+        "label": "dogs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "9_frisbee_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          305,
+          226,
+          387,
+          274
+        ],
+        "label": "frisbee",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "9_play_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          298,
+          222,
+          394,
+          278
+        ],
+        "label": "play",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      },
+      {
+        "semantic_unit_id": "9_snow_3",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          94,
+          639,
+          358
+        ],
+        "label": "snow",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "10.jpg": {
+    "image_size": [
+      640,
+      424
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "10_boats_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          162,
+          270,
+          388,
+          340
+        ],
+        "label": "boats",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "10_harbor_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          108,
+          221,
+          639,
+          415
+        ],
+        "label": "harbor",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      },
+      {
+        "semantic_unit_id": "10_review1000_0_background_moored_boats",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          90,
+          189,
+          640,
+          290
+        ],
+        "label": "background moored boats",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "11.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "11_train_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          267,
+          45,
+          391,
+          427
+        ],
+        "label": "train",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "11_railroad_tracks_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          280,
+          423,
+          371,
+          479
+        ],
+        "label": "railroad tracks",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "11_mountain_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          0,
+          321,
+          450
+        ],
+        "label": "mountain",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "12.jpg": {
+    "image_size": [
+      480,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 5,
+    "picked": [
+      {
+        "semantic_unit_id": "12_horses_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          15,
+          194,
+          458,
+          638
+        ],
+        "label": "horses",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "12_horses_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          1,
+          182,
+          182,
+          639
+        ],
+        "label": "horses",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "12_harness_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          3,
+          198,
+          455,
+          637
+        ],
+        "label": "harness",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "12_red_plumes_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          308,
+          25,
+          464,
+          219
+        ],
+        "label": "red plumes",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "12_red_plumes_2",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          12,
+          6,
+          199,
+          241
+        ],
+        "label": "red plumes",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "13.jpg": {
+    "image_size": [
+      640,
+      426
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "13_cake_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          179,
+          218,
+          431,
+          389
+        ],
+        "label": "cake",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "13_knife_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          342,
+          141,
+          435,
+          268
+        ],
+        "label": "knife",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "13_cut_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          134,
+          81,
+          640,
+          426
+        ],
+        "label": "cut",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "14.jpg": {
+    "image_size": [
+      640,
+      467
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "14_man_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          368,
+          23,
+          501,
+          346
+        ],
+        "label": "man",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "14_horse_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          304,
+          111,
+          508,
+          466
+        ],
+        "label": "horse",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "14_ride_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          288,
+          0,
+          524,
+          467
+        ],
+        "label": "ride",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      },
+      {
+        "semantic_unit_id": "14_review1000_0_street_crowd",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          89,
+          640,
+          467
+        ],
+        "label": "street crowd",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "15.jpg": {
+    "image_size": [
+      480,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "15_man_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          126,
+          79,
+          362,
+          591
+        ],
+        "label": "man",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "15_cell_phone_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          224,
+          126,
+          238,
+          143
+        ],
+        "label": "cell phone",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "15_costume_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          126,
+          138,
+          356,
+          516
+        ],
+        "label": "costume",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "16.jpg": {
+    "image_size": [
+      612,
+      612
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 8,
+    "picked": [
+      {
+        "semantic_unit_id": "16_oranges_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          79,
+          229,
+          506,
+          428
+        ],
+        "label": "oranges",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "16_oranges_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          0,
+          141,
+          160,
+          376
+        ],
+        "label": "oranges",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "16_oranges_0",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          448,
+          126,
+          612,
+          407
+        ],
+        "label": "oranges",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "16_oranges_0",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          391,
+          0,
+          612,
+          240
+        ],
+        "label": "oranges",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "16_oranges_0",
+        "candidate_instance": 4,
+        "kept_for_union": true,
+        "box": [
+          0,
+          0,
+          257,
+          175
+        ],
+        "label": "oranges",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "16_oranges_0",
+        "candidate_instance": 5,
+        "kept_for_union": true,
+        "box": [
+          243,
+          12,
+          387,
+          106
+        ],
+        "label": "oranges",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "16_oranges_0",
+        "candidate_instance": 6,
+        "kept_for_union": true,
+        "box": [
+          304,
+          0,
+          448,
+          105
+        ],
+        "label": "oranges",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "16_cloth_bag_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          343,
+          612,
+          611
+        ],
+        "label": "cloth bag",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "17.jpg": {
+    "image_size": [
+      444,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "17_baseball_player_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          166,
+          40,
+          415,
+          608
+        ],
+        "label": "baseball player",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "17_bat_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          187,
+          40,
+          269,
+          221
+        ],
+        "label": "bat",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "17_baseball_field_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          163,
+          442,
+          637
+        ],
+        "label": "baseball field",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "18.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "18_birthday_cake_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          205,
+          154,
+          380,
+          268
+        ],
+        "label": "birthday cake",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "18_people_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          5,
+          2,
+          635,
+          475
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "18_celebrate_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          166,
+          125,
+          640,
+          480
+        ],
+        "label": "birthday party table",
+        "semantic_type": "scene_context",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "19.jpg": {
+    "image_size": [
+      425,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "19_man_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          70,
+          118,
+          410,
+          638
+        ],
+        "label": "man",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "19_scissors_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          94,
+          49,
+          227,
+          556
+        ],
+        "label": "scissors",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "19_hold_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          43,
+          2,
+          425,
+          640
+        ],
+        "label": "hold",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "20.jpg": {
+    "image_size": [
+      640,
+      512
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 2,
+    "picked": [
+      {
+        "semantic_unit_id": "20_cat_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          246,
+          181,
+          633,
+          374
+        ],
+        "label": "cat",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "20_toilet_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          1,
+          537,
+          511
+        ],
+        "label": "toilet",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "21.jpg": {
+    "image_size": [
+      640,
+      328
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 11,
+    "picked": [
+      {
+        "semantic_unit_id": "21_pigs_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          230,
+          67,
+          322,
+          104
+        ],
+        "label": "pigs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "21_pigs_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          64,
+          118,
+          191,
+          159
+        ],
+        "label": "pigs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "21_pigs_0",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          226,
+          112,
+          342,
+          147
+        ],
+        "label": "pigs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "21_pigs_0",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          428,
+          68,
+          531,
+          96
+        ],
+        "label": "pigs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "21_pigs_0",
+        "candidate_instance": 4,
+        "kept_for_union": true,
+        "box": [
+          0,
+          171,
+          157,
+          216
+        ],
+        "label": "pigs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "21_pigs_0",
+        "candidate_instance": 5,
+        "kept_for_union": true,
+        "box": [
+          540,
+          84,
+          628,
+          111
+        ],
+        "label": "pigs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "21_pigs_0",
+        "candidate_instance": 6,
+        "kept_for_union": true,
+        "box": [
+          468,
+          128,
+          570,
+          171
+        ],
+        "label": "pigs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "21_pigs_0",
+        "candidate_instance": 7,
+        "kept_for_union": true,
+        "box": [
+          338,
+          72,
+          395,
+          97
+        ],
+        "label": "pigs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "21_pigs_0",
+        "candidate_instance": 8,
+        "kept_for_union": true,
+        "box": [
+          429,
+          110,
+          512,
+          140
+        ],
+        "label": "pigs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "21_pigs_0",
+        "candidate_instance": 9,
+        "kept_for_union": true,
+        "box": [
+          322,
+          85,
+          448,
+          126
+        ],
+        "label": "pigs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "21_grass_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          1,
+          639,
+          327
+        ],
+        "label": "grass",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "22.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "22_kayaks_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          428,
+          130,
+          639,
+          479
+        ],
+        "label": "kayaks",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "22_kayaks_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          1,
+          152,
+          275,
+          479
+        ],
+        "label": "kayaks",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "22_shore_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          184,
+          638,
+          361
+        ],
+        "label": "shore",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      },
+      {
+        "semantic_unit_id": "22_water_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          0,
+          639,
+          193
+        ],
+        "label": "water",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "23.jpg": {
+    "image_size": [
+      640,
+      476
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 5,
+    "picked": [
+      {
+        "semantic_unit_id": "23_sandwiches_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          189,
+          172,
+          386,
+          375
+        ],
+        "label": "cake slice",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "23_sandwiches_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          1,
+          167,
+          193,
+          364
+        ],
+        "label": "cake slice",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "23_plate_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          102,
+          382,
+          471
+        ],
+        "label": "plate",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "23_knife_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          131,
+          151,
+          415,
+          191
+        ],
+        "label": "knife",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "23_review1000_2_tobacco_pipe",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          486,
+          164,
+          640,
+          455
+        ],
+        "label": "tobacco pipe",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "24.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "24_scissors_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          39,
+          1,
+          438,
+          370
+        ],
+        "label": "scissors",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "24_thread_spool_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          455,
+          5,
+          547,
+          155
+        ],
+        "label": "thread spool",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "24_pencil_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          368,
+          139,
+          528,
+          479
+        ],
+        "label": "pencil",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "25.jpg": {
+    "image_size": [
+      640,
+      427
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 18,
+    "picked": [
+      {
+        "semantic_unit_id": "25_children_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          140,
+          154,
+          222,
+          375
+        ],
+        "label": "children",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_children_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          47,
+          172,
+          112,
+          378
+        ],
+        "label": "children",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_children_0",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          221,
+          159,
+          290,
+          380
+        ],
+        "label": "children",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_children_0",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          415,
+          171,
+          479,
+          370
+        ],
+        "label": "children",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_children_0",
+        "candidate_instance": 4,
+        "kept_for_union": true,
+        "box": [
+          85,
+          171,
+          150,
+          356
+        ],
+        "label": "children",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_children_0",
+        "candidate_instance": 5,
+        "kept_for_union": true,
+        "box": [
+          17,
+          177,
+          67,
+          346
+        ],
+        "label": "children",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_children_0",
+        "candidate_instance": 6,
+        "kept_for_union": true,
+        "box": [
+          283,
+          183,
+          369,
+          372
+        ],
+        "label": "children",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_soccer_balls_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          78,
+          204,
+          114,
+          242
+        ],
+        "label": "soccer balls",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_soccer_balls_1",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          159,
+          338,
+          192,
+          373
+        ],
+        "label": "soccer balls",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_soccer_balls_1",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          323,
+          324,
+          344,
+          355
+        ],
+        "label": "soccer balls",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_soccer_balls_1",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          0,
+          334,
+          15,
+          361
+        ],
+        "label": "soccer balls",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_soccer_balls_1",
+        "candidate_instance": 4,
+        "kept_for_union": true,
+        "box": [
+          412,
+          214,
+          438,
+          248
+        ],
+        "label": "soccer balls",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_soccer_balls_1",
+        "candidate_instance": 5,
+        "kept_for_union": true,
+        "box": [
+          408,
+          344,
+          445,
+          376
+        ],
+        "label": "soccer balls",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_soccer_balls_1",
+        "candidate_instance": 6,
+        "kept_for_union": true,
+        "box": [
+          69,
+          329,
+          99,
+          357
+        ],
+        "label": "soccer balls",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_soccer_balls_1",
+        "candidate_instance": 7,
+        "kept_for_union": true,
+        "box": [
+          41,
+          322,
+          70,
+          344
+        ],
+        "label": "soccer balls",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_coaches_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          538,
+          81,
+          629,
+          361
+        ],
+        "label": "coaches",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_coaches_2",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          301,
+          64,
+          452,
+          381
+        ],
+        "label": "coaches",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "25_field_3",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          136,
+          639,
+          425
+        ],
+        "label": "field",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "26.jpg": {
+    "image_size": [
+      640,
+      427
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "26_bananas_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          214,
+          639,
+          390
+        ],
+        "label": "bananas",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "26_crate_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          363,
+          294,
+          426
+        ],
+        "label": "crate",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "26_crate_1",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          303,
+          376,
+          639,
+          426
+        ],
+        "label": "crate",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "27.jpg": {
+    "image_size": [
+      427,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "27_teddy_bears_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          113,
+          270,
+          426,
+          614
+        ],
+        "label": "teddy bears",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "27_teddy_bears_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          0,
+          14,
+          427,
+          537
+        ],
+        "label": "teddy bears",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "27_ribbons_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          177,
+          392,
+          375,
+          630
+        ],
+        "label": "ribbons",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "28.jpg": {
+    "image_size": [
+      480,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "28_baby_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          6,
+          1,
+          468,
+          637
+        ],
+        "label": "baby",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "28_toothbrush_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          150,
+          206,
+          263,
+          475
+        ],
+        "label": "toothbrush",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "28_mouth_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          215,
+          198,
+          285,
+          258
+        ],
+        "label": "mouth",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "29.jpg": {
+    "image_size": [
+      640,
+      426
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "29_elephants_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          137,
+          61,
+          386,
+          407
+        ],
+        "label": "elephants",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "29_elephants_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          478,
+          119,
+          639,
+          402
+        ],
+        "label": "elephants",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "29_elephants_0",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          1,
+          116,
+          179,
+          392
+        ],
+        "label": "elephants",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "29_dust_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          308,
+          36,
+          493,
+          382
+        ],
+        "label": "dust",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "30.jpg": {
+    "image_size": [
+      640,
+      356
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "30_surfer_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          223,
+          140,
+          328,
+          261
+        ],
+        "label": "surfer",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "30_wave_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          56,
+          638,
+          269
+        ],
+        "label": "wave",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "30_surf_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          39,
+          640,
+          286
+        ],
+        "label": "surf",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "31.jpg": {
+    "image_size": [
+      480,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 2,
+    "picked": [
+      {
+        "semantic_unit_id": "31_street_clock_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          106,
+          0,
+          391,
+          640
+        ],
+        "label": "street clock",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "31_sign_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          120,
+          182,
+          377,
+          250
+        ],
+        "label": "clock name plaque",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "32.jpg": {
+    "image_size": [
+      500,
+      375
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 5,
+    "picked": [
+      {
+        "semantic_unit_id": "32_man_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          412,
+          197,
+          499,
+          374
+        ],
+        "label": "man",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "32_vehicles_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          308,
+          220,
+          397,
+          312
+        ],
+        "label": "vehicles",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "32_vehicles_1",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          160,
+          245,
+          238,
+          301
+        ],
+        "label": "vehicles",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "32_storefronts_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          95,
+          162,
+          198,
+          288
+        ],
+        "label": "storefronts",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "32_street_3",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          273,
+          420,
+          375
+        ],
+        "label": "street",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "33.jpg": {
+    "image_size": [
+      640,
+      427
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "33_man_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          33,
+          63,
+          198,
+          293
+        ],
+        "label": "man",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "33_man_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          298,
+          72,
+          468,
+          425
+        ],
+        "label": "man",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "33_banana_costume_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          145,
+          0,
+          385,
+          189
+        ],
+        "label": "banana costume",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "34.jpg": {
+    "image_size": [
+      427,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "34_porcelain_vase_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          96,
+          78,
+          307,
+          497
+        ],
+        "label": "porcelain vase",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "34_porcelain_vase_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          256,
+          102,
+          409,
+          348
+        ],
+        "label": "porcelain mug",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "34_bird_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          134,
+          288,
+          271,
+          383
+        ],
+        "label": "bird motif on vase",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "34_window_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          1,
+          425,
+          279
+        ],
+        "label": "window",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "35.jpg": {
+    "image_size": [
+      640,
+      500
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 8,
+    "picked": [
+      {
+        "semantic_unit_id": "35_pitcher_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          159,
+          101,
+          361,
+          323
+        ],
+        "label": "pitcher",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "35_oranges_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          315,
+          274,
+          395,
+          344
+        ],
+        "label": "oranges",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "35_oranges_1",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          442,
+          253,
+          516,
+          317
+        ],
+        "label": "oranges",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "35_oranges_1",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          93,
+          223,
+          154,
+          283
+        ],
+        "label": "oranges",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "35_oranges_1",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          132,
+          199,
+          184,
+          245
+        ],
+        "label": "oranges",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "35_oranges_1",
+        "candidate_instance": 4,
+        "kept_for_union": true,
+        "box": [
+          317,
+          345,
+          393,
+          412
+        ],
+        "label": "oranges",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "35_oranges_1",
+        "candidate_instance": 5,
+        "kept_for_union": true,
+        "box": [
+          444,
+          314,
+          518,
+          378
+        ],
+        "label": "oranges",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "35_candle_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          384,
+          88,
+          404,
+          155
+        ],
+        "label": "candle",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "36.jpg": {
+    "image_size": [
+      640,
+      481
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "36_bird_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          249,
+          162,
+          610,
+          345
+        ],
+        "label": "bird",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "36_apple_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          165,
+          248,
+          305,
+          354
+        ],
+        "label": "apple",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "36_eat_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          129,
+          147,
+          640,
+          369
+        ],
+        "label": "eat",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      },
+      {
+        "semantic_unit_id": "36_flowerpot_3",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          18,
+          140,
+          624,
+          466
+        ],
+        "label": "flowerpot",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "37.jpg": {
+    "image_size": [
+      640,
+      416
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 9,
+    "picked": [
+      {
+        "semantic_unit_id": "37_boats_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          485,
+          175,
+          575,
+          252
+        ],
+        "label": "boats",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "37_boats_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          293,
+          243,
+          356,
+          288
+        ],
+        "label": "boats",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "37_boats_0",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          161,
+          182,
+          281,
+          279
+        ],
+        "label": "boats",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "37_boats_0",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          61,
+          185,
+          173,
+          278
+        ],
+        "label": "boats",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "37_boats_0",
+        "candidate_instance": 4,
+        "kept_for_union": true,
+        "box": [
+          302,
+          180,
+          363,
+          232
+        ],
+        "label": "boats",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "37_boats_0",
+        "candidate_instance": 5,
+        "kept_for_union": true,
+        "box": [
+          258,
+          184,
+          300,
+          232
+        ],
+        "label": "boats",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "37_boats_0",
+        "candidate_instance": 6,
+        "kept_for_union": true,
+        "box": [
+          443,
+          221,
+          485,
+          251
+        ],
+        "label": "boats",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "37_people_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          302,
+          207,
+          339,
+          256
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "37_river_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          196,
+          638,
+          414
+        ],
+        "label": "river",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "38.jpg": {
+    "image_size": [
+      512,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "38_train_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          95,
+          214,
+          432,
+          496
+        ],
+        "label": "train",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "38_people_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          246,
+          284,
+          417,
+          427
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "38_forest_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          6,
+          510,
+          633
+        ],
+        "label": "forest",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "39.jpg": {
+    "image_size": [
+      640,
+      526
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "39_boat_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          323,
+          201,
+          484,
+          239
+        ],
+        "label": "boat",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "39_boat_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          22,
+          209,
+          464,
+          391
+        ],
+        "label": "boat",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "39_rope_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          98,
+          291,
+          534,
+          505
+        ],
+        "label": "rope",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "39_water_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          22,
+          222,
+          619,
+          506
+        ],
+        "label": "water",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "40.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 5,
+    "picked": [
+      {
+        "semantic_unit_id": "40_zebras_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          108,
+          272,
+          243,
+          356
+        ],
+        "label": "zebras",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "40_zebras_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          429,
+          270,
+          539,
+          338
+        ],
+        "label": "zebras",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "40_wildebeest_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          272,
+          267,
+          375,
+          345
+        ],
+        "label": "wildebeest",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "40_graze_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          99,
+          283,
+          563,
+          396
+        ],
+        "label": "graze",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      },
+      {
+        "semantic_unit_id": "40_grassland_3",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          164,
+          638,
+          478
+        ],
+        "label": "grassland",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "41.jpg": {
+    "image_size": [
+      375,
+      500
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "41_chair_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          168,
+          287,
+          355,
+          499
+        ],
+        "label": "chair",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "41_curtains_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          86,
+          1,
+          276,
+          488
+        ],
+        "label": "curtains",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "41_television_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          180,
+          97,
+          369
+        ],
+        "label": "television",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "41_bookcase_3",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          279,
+          110,
+          374,
+          462
+        ],
+        "label": "bookcase",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "42.jpg": {
+    "image_size": [
+      428,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "42_train_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          190,
+          427,
+          395
+        ],
+        "label": "train",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "42_bicyclist_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          202,
+          345,
+          297,
+          559
+        ],
+        "label": "bicyclist",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "42_bicycle_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          220,
+          418,
+          295,
+          573
+        ],
+        "label": "bicycle",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "42_ride_3",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          194,
+          327,
+          305,
+          591
+        ],
+        "label": "ride",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "43.jpg": {
+    "image_size": [
+      640,
+      426
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "43_child_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          46,
+          1,
+          624,
+          424
+        ],
+        "label": "child",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "43_pizza_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          130,
+          265,
+          352,
+          386
+        ],
+        "label": "pizza",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "43_eat_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          0,
+          640,
+          426
+        ],
+        "label": "eat",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "44.jpg": {
+    "image_size": [
+      640,
+      427
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "44_giraffes_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          228,
+          63,
+          522,
+          393
+        ],
+        "label": "giraffes",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "44_giraffes_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          164,
+          93,
+          414,
+          395
+        ],
+        "label": "giraffes",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "44_giraffes_0",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          569,
+          88,
+          640,
+          179
+        ],
+        "label": "giraffes",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "44_fence_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          113,
+          538,
+          393
+        ],
+        "label": "fence",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "45.jpg": {
+    "image_size": [
+      480,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "45_bed_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          58,
+          250,
+          415,
+          640
+        ],
+        "label": "bed",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "45_canopy_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          29,
+          19,
+          456,
+          224
+        ],
+        "label": "canopy",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "45_bedroom_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          2,
+          478,
+          638
+        ],
+        "label": "bedroom",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "46.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 9,
+    "picked": [
+      {
+        "semantic_unit_id": "46_dining_table_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          15,
+          146,
+          588,
+          478
+        ],
+        "label": "dining table",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "46_plates_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          381,
+          260,
+          554,
+          358
+        ],
+        "label": "plates",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "46_plates_1",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          41,
+          211,
+          193,
+          288
+        ],
+        "label": "plates",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "46_plates_1",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          212,
+          131,
+          348,
+          223
+        ],
+        "label": "plates",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "46_wine_glasses_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          299,
+          199,
+          362,
+          328
+        ],
+        "label": "wine glasses",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "46_wine_glasses_2",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          420,
+          141,
+          465,
+          255
+        ],
+        "label": "wine glasses",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "46_wine_glasses_2",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          174,
+          171,
+          220,
+          269
+        ],
+        "label": "wine glasses",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "46_wine_glasses_2",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          374,
+          100,
+          411,
+          144
+        ],
+        "label": "wine glasses",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "46_food_3",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          145,
+          283,
+          272,
+          353
+        ],
+        "label": "food",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "47.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "47_woman_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          334,
+          79,
+          597,
+          479
+        ],
+        "label": "woman",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "47_boat_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          251,
+          640,
+          479
+        ],
+        "label": "boat",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "47_water_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          183,
+          639,
+          421
+        ],
+        "label": "water",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "48.jpg": {
+    "image_size": [
+      500,
+      333
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "48_giraffes_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          93,
+          73,
+          243,
+          289
+        ],
+        "label": "giraffes",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "48_giraffes_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          145,
+          81,
+          338,
+          281
+        ],
+        "label": "giraffes",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "48_trees_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          1,
+          498,
+          299
+        ],
+        "label": "trees",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "49.jpg": {
+    "image_size": [
+      640,
+      578
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "49_man_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          386,
+          141,
+          519,
+          486
+        ],
+        "label": "man",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "49_horse_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          122,
+          156,
+          380,
+          503
+        ],
+        "label": "horse",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "49_review1000_0_blue_rocky_setting",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          0,
+          640,
+          578
+        ],
+        "label": "blue rocky setting",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "50.jpg": {
+    "image_size": [
+      612,
+      612
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 6,
+    "picked": [
+      {
+        "semantic_unit_id": "50_broccoli_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          160,
+          137,
+          300,
+          251
+        ],
+        "label": "broccoli",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "50_broccoli_1",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          227,
+          39,
+          335,
+          152
+        ],
+        "label": "broccoli",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "50_broccoli_1",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          0,
+          51,
+          84,
+          155
+        ],
+        "label": "broccoli",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "50_broccoli_1",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          0,
+          152,
+          142,
+          325
+        ],
+        "label": "broccoli",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "50_broccoli_1",
+        "candidate_instance": 4,
+        "kept_for_union": true,
+        "box": [
+          125,
+          102,
+          212,
+          172
+        ],
+        "label": "broccoli",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "50_plate_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          1,
+          611,
+          611
+        ],
+        "label": "plate",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "51.jpg": {
+    "image_size": [
+      413,
+      500
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 2,
+    "picked": [
+      {
+        "semantic_unit_id": "51_teddy_bear_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          7,
+          35,
+          360,
+          488
+        ],
+        "label": "teddy bear",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "51_bow_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          130,
+          228,
+          236,
+          301
+        ],
+        "label": "bow",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "52.jpg": {
+    "image_size": [
+      640,
+      458
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 8,
+    "picked": [
+      {
+        "semantic_unit_id": "52_fire_truck_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          54,
+          46,
+          639,
+          440
+        ],
+        "label": "fire truck",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "52_christmas_decorations_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          53,
+          14,
+          638,
+          435
+        ],
+        "label": "Christmas decorations",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "52_people_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          12,
+          165,
+          61,
+          309
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "52_people_2",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          48,
+          149,
+          95,
+          274
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "52_people_2",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          0,
+          141,
+          22,
+          300
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "52_people_2",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          402,
+          34,
+          523,
+          155
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "52_people_2",
+        "candidate_instance": 4,
+        "kept_for_union": true,
+        "box": [
+          192,
+          196,
+          258,
+          262
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "52_parade_3",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          54,
+          26,
+          638,
+          436
+        ],
+        "label": "parade",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "53.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 2,
+    "picked": [
+      {
+        "semantic_unit_id": "53_donut_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          229,
+          221,
+          558,
+          446
+        ],
+        "label": "donut",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "53_coffee_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          71,
+          15,
+          279,
+          207
+        ],
+        "label": "coffee",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "54.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 9,
+    "picked": [
+      {
+        "semantic_unit_id": "54_sheep_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          156,
+          186,
+          289,
+          354
+        ],
+        "label": "sheep",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "54_sheep_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          271,
+          157,
+          382,
+          304
+        ],
+        "label": "sheep",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "54_sheep_0",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          445,
+          155,
+          551,
+          463
+        ],
+        "label": "sheep",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "54_sheep_0",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          364,
+          153,
+          442,
+          307
+        ],
+        "label": "sheep",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "54_sheep_0",
+        "candidate_instance": 4,
+        "kept_for_union": true,
+        "box": [
+          219,
+          117,
+          282,
+          224
+        ],
+        "label": "sheep",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "54_sheep_0",
+        "candidate_instance": 5,
+        "kept_for_union": true,
+        "box": [
+          0,
+          156,
+          158,
+          311
+        ],
+        "label": "sheep",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "54_lambs_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          329,
+          137,
+          381,
+          196
+        ],
+        "label": "lambs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "54_lambs_1",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          12,
+          220,
+          135,
+          312
+        ],
+        "label": "lambs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "54_field_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          1,
+          638,
+          478
+        ],
+        "label": "field",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "55.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 2,
+    "picked": [
+      {
+        "semantic_unit_id": "55_zebra_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          124,
+          92,
+          512,
+          433
+        ],
+        "label": "zebra",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "55_snow_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          230,
+          639,
+          479
+        ],
+        "label": "snow",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "56.jpg": {
+    "image_size": [
+      640,
+      415
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 5,
+    "picked": [
+      {
+        "semantic_unit_id": "56_elephants_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          82,
+          271,
+          232,
+          366
+        ],
+        "label": "elephants",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "56_elephants_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          227,
+          267,
+          350,
+          367
+        ],
+        "label": "elephants",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "56_trees_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          96,
+          4,
+          555,
+          304
+        ],
+        "label": "trees",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "56_trees_1",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          387,
+          160,
+          628,
+          304
+        ],
+        "label": "trees",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "56_savanna_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          82,
+          271,
+          233,
+          366
+        ],
+        "label": "savanna",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "57.jpg": {
+    "image_size": [
+      470,
+      500
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 5,
+    "picked": [
+      {
+        "semantic_unit_id": "57_elephants_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          113,
+          121,
+          292,
+          286
+        ],
+        "label": "elephants",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "57_elephants_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          393,
+          133,
+          470,
+          262
+        ],
+        "label": "elephants",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "57_riders_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          155,
+          82,
+          215,
+          172
+        ],
+        "label": "riders",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "57_parade_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          82,
+          469,
+          347
+        ],
+        "label": "parade",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      },
+      {
+        "semantic_unit_id": "57_street_3",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          254,
+          469,
+          499
+        ],
+        "label": "street",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "58.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 7,
+    "picked": [
+      {
+        "semantic_unit_id": "58_soccer_players_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          142,
+          99,
+          279,
+          384
+        ],
+        "label": "soccer players",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "58_soccer_players_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          429,
+          69,
+          524,
+          386
+        ],
+        "label": "soccer players",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "58_soccer_players_0",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          248,
+          95,
+          340,
+          382
+        ],
+        "label": "soccer players",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "58_soccer_players_0",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          318,
+          155,
+          474,
+          444
+        ],
+        "label": "soccer players",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "58_soccer_players_0",
+        "candidate_instance": 4,
+        "kept_for_union": true,
+        "box": [
+          327,
+          81,
+          404,
+          383
+        ],
+        "label": "soccer players",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "58_soccer_ball_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          246,
+          250,
+          287,
+          293
+        ],
+        "label": "soccer ball",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "58_kick_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          111,
+          39,
+          555,
+          474
+        ],
+        "label": "kick",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "59.jpg": {
+    "image_size": [
+      640,
+      479
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 9,
+    "picked": [
+      {
+        "semantic_unit_id": "59_pasta_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          104,
+          1,
+          639,
+          478
+        ],
+        "label": "pasta",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "59_broccoli_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          237,
+          166,
+          415,
+          372
+        ],
+        "label": "broccoli",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "59_broccoli_1",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          491,
+          0,
+          639,
+          144
+        ],
+        "label": "broccoli",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "59_broccoli_1",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          150,
+          0,
+          244,
+          69
+        ],
+        "label": "broccoli",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "59_broccoli_1",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          309,
+          15,
+          489,
+          212
+        ],
+        "label": "broccoli",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "59_broccoli_1",
+        "candidate_instance": 4,
+        "kept_for_union": true,
+        "box": [
+          109,
+          69,
+          249,
+          208
+        ],
+        "label": "broccoli",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "59_broccoli_1",
+        "candidate_instance": 5,
+        "kept_for_union": true,
+        "box": [
+          458,
+          287,
+          639,
+          478
+        ],
+        "label": "broccoli",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "59_broccoli_1",
+        "candidate_instance": 6,
+        "kept_for_union": true,
+        "box": [
+          230,
+          56,
+          296,
+          110
+        ],
+        "label": "broccoli",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "59_plate_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          1,
+          639,
+          478
+        ],
+        "label": "plate",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "60.jpg": {
+    "image_size": [
+      640,
+      427
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 6,
+    "picked": [
+      {
+        "semantic_unit_id": "60_stop_sign_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          239,
+          143,
+          430,
+          379
+        ],
+        "label": "stop sign",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "60_street_signs_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          253,
+          49,
+          396,
+          96
+        ],
+        "label": "street signs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "60_street_signs_1",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          290,
+          73,
+          373,
+          145
+        ],
+        "label": "street signs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "60_street_signs_1",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          239,
+          143,
+          430,
+          340
+        ],
+        "label": "street signs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "60_street_signs_1",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          296,
+          338,
+          377,
+          379
+        ],
+        "label": "street signs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "60_autumn_trees_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          1,
+          638,
+          425
+        ],
+        "label": "autumn trees",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "61.jpg": {
+    "image_size": [
+      640,
+      427
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "61_zebras_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          0,
+          553,
+          408
+        ],
+        "label": "zebras",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "61_grass_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          1,
+          638,
+          426
+        ],
+        "label": "grass",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      },
+      {
+        "semantic_unit_id": "61_graze_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          0,
+          640,
+          427
+        ],
+        "label": "graze",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "62.jpg": {
+    "image_size": [
+      640,
+      427
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "62_elephant_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          88,
+          166,
+          361,
+          343
+        ],
+        "label": "elephant",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "62_elephant_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          3,
+          118,
+          120,
+          219
+        ],
+        "label": "elephant",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "62_forest_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          1,
+          637,
+          425
+        ],
+        "label": "forest",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "63.jpg": {
+    "image_size": [
+      640,
+      427
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 5,
+    "picked": [
+      {
+        "semantic_unit_id": "63_woman_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          329,
+          51,
+          596,
+          425
+        ],
+        "label": "woman",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "63_child_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          207,
+          157,
+          500,
+          425
+        ],
+        "label": "child",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "63_luggage_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          270,
+          155,
+          426
+        ],
+        "label": "luggage",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "63_luggage_2",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          128,
+          248,
+          269,
+          408
+        ],
+        "label": "luggage",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "63_hug_3",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          176,
+          21,
+          627,
+          427
+        ],
+        "label": "hug",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "64.jpg": {
+    "image_size": [
+      640,
+      304
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 2,
+    "picked": [
+      {
+        "semantic_unit_id": "64_red_airplane_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          20,
+          29,
+          591,
+          243
+        ],
+        "label": "red airplane",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "64_runway_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          207,
+          638,
+          301
+        ],
+        "label": "runway",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "65.jpg": {
+    "image_size": [
+      640,
+      427
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "65_woman_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          217,
+          95,
+          442,
+          426
+        ],
+        "label": "woman",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "65_horse_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          57,
+          54,
+          290,
+          426
+        ],
+        "label": "horse",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "65_beach_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          187,
+          638,
+          426
+        ],
+        "label": "beach",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "66.jpg": {
+    "image_size": [
+      640,
+      425
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 2,
+    "picked": [
+      {
+        "semantic_unit_id": "66_airplane_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          293,
+          64,
+          433,
+          136
+        ],
+        "label": "airplane",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "66_trees_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          182,
+          638,
+          424
+        ],
+        "label": "trees",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "67.jpg": {
+    "image_size": [
+      640,
+      425
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "67_woman_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          27,
+          184,
+          424
+        ],
+        "label": "woman",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "67_donuts_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          399,
+          172,
+          628,
+          288
+        ],
+        "label": "donuts",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "67_display_case_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          135,
+          2,
+          638,
+          423
+        ],
+        "label": "display case",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "68.jpg": {
+    "image_size": [
+      640,
+      427
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 6,
+    "picked": [
+      {
+        "semantic_unit_id": "68_zebras_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          465,
+          227,
+          546,
+          297
+        ],
+        "label": "zebras",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "68_zebras_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          82,
+          158,
+          231,
+          291
+        ],
+        "label": "zebras",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "68_zebras_0",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          507,
+          152,
+          581,
+          297
+        ],
+        "label": "zebras",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "68_zebras_0",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          293,
+          182,
+          447,
+          291
+        ],
+        "label": "zebras",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "68_zebras_0",
+        "candidate_instance": 4,
+        "kept_for_union": true,
+        "box": [
+          495,
+          200,
+          570,
+          297
+        ],
+        "label": "zebras",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "68_grassland_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          155,
+          638,
+          425
+        ],
+        "label": "grassland",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "69.jpg": {
+    "image_size": [
+      640,
+      439
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "69_baseball_player_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          266,
+          122,
+          409,
+          362
+        ],
+        "label": "baseball player",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "69_bat_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          265,
+          217,
+          312,
+          260
+        ],
+        "label": "bat",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "69_baseball_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          269,
+          214,
+          283,
+          229
+        ],
+        "label": "baseball",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "69_catcher_3",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          39,
+          237,
+          217,
+          438
+        ],
+        "label": "catcher",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "70.jpg": {
+    "image_size": [
+      640,
+      427
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "70_goalkeeper_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          376,
+          61,
+          524,
+          391
+        ],
+        "label": "goalkeeper",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "70_soccer_ball_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          240,
+          274,
+          267,
+          300
+        ],
+        "label": "soccer ball",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "70_soccer_ball_1",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          387,
+          158,
+          427,
+          199
+        ],
+        "label": "soccer ball",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "70_run_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          217,
+          35,
+          547,
+          417
+        ],
+        "label": "run",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "71.jpg": {
+    "image_size": [
+      640,
+      361
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "71_dog_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          287,
+          36,
+          428,
+          325
+        ],
+        "label": "dog",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "71_frisbee_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          310,
+          118,
+          437,
+          203
+        ],
+        "label": "frisbee",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "71_run_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          276,
+          13,
+          439,
+          348
+        ],
+        "label": "run",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "72.jpg": {
+    "image_size": [
+      640,
+      360
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "72_white_dog_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          174,
+          106,
+          426,
+          344
+        ],
+        "label": "white dog",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "72_people_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          68,
+          9,
+          326,
+          278
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "72_bench_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          133,
+          225,
+          359
+        ],
+        "label": "bench",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "72_sit_3",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          0,
+          460,
+          360
+        ],
+        "label": "sit",
+        "semantic_type": "state_action",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "73.jpg": {
+    "image_size": [
+      640,
+      427
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "73_jet_ski_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          418,
+          229,
+          477,
+          269
+        ],
+        "label": "jet ski",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "73_rider_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          426,
+          199,
+          471,
+          263
+        ],
+        "label": "rider",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "73_water_spray_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          7,
+          428,
+          251
+        ],
+        "label": "water spray",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "74.jpg": {
+    "image_size": [
+      500,
+      335
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "74_man_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          59,
+          94,
+          263,
+          334
+        ],
+        "label": "man",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "74_bat_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          216,
+          9,
+          340,
+          170
+        ],
+        "label": "bat",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "74_swing_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          37,
+          0,
+          362,
+          335
+        ],
+        "label": "swing",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "75.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "75_train_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          223,
+          187,
+          447,
+          385
+        ],
+        "label": "train",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "75_cars_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          256,
+          298,
+          479
+        ],
+        "label": "cars",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "75_railroad_crossing_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          187,
+          638,
+          478
+        ],
+        "label": "railroad crossing",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "76.jpg": {
+    "image_size": [
+      500,
+      334
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "76_man_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          137,
+          19,
+          358,
+          333
+        ],
+        "label": "man",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "76_glass_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          253,
+          192,
+          281,
+          274
+        ],
+        "label": "glass",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "76_hold_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          119,
+          0,
+          376,
+          334
+        ],
+        "label": "hold",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "77.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "77_people_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          71,
+          39,
+          574,
+          477
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "77_sheep_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          16,
+          319,
+          333
+        ],
+        "label": "sheep",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "77_sheep_1",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          1,
+          0,
+          445,
+          159
+        ],
+        "label": "sheep",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "77_pet_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          0,
+          620,
+          480
+        ],
+        "label": "pet",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "78.jpg": {
+    "image_size": [
+      480,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "78_ducks_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          284,
+          371,
+          537
+        ],
+        "label": "ducks",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "78_ducks_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          257,
+          166,
+          389,
+          290
+        ],
+        "label": "ducks",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "78_pond_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          108,
+          479,
+          638
+        ],
+        "label": "pond",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "79.jpg": {
+    "image_size": [
+      640,
+      511
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 2,
+    "picked": [
+      {
+        "semantic_unit_id": "79_elephant_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          149,
+          116,
+          452,
+          368
+        ],
+        "label": "elephant",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "79_grassland_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          156,
+          639,
+          509
+        ],
+        "label": "grassland",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "80.jpg": {
+    "image_size": [
+      612,
+      612
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 2,
+    "picked": [
+      {
+        "semantic_unit_id": "80_tennis_rackets_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          222,
+          8,
+          606,
+          606
+        ],
+        "label": "tennis rackets",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "80_tennis_rackets_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          6,
+          120,
+          322,
+          607
+        ],
+        "label": "tennis rackets",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "81.jpg": {
+    "image_size": [
+      500,
+      333
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 5,
+    "picked": [
+      {
+        "semantic_unit_id": "81_skier_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          106,
+          22,
+          260,
+          154
+        ],
+        "label": "skier",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "81_skis_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          6,
+          138,
+          256,
+          166
+        ],
+        "label": "skis",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "81_ski_poles_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          131,
+          86,
+          334,
+          147
+        ],
+        "label": "ski poles",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "81_turn_3",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          88,
+          11,
+          352,
+          165
+        ],
+        "label": "turn",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      },
+      {
+        "semantic_unit_id": "81_snow_4",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          1,
+          499,
+          332
+        ],
+        "label": "snow",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "82.jpg": {
+    "image_size": [
+      640,
+      427
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 5,
+    "picked": [
+      {
+        "semantic_unit_id": "82_bicyclists_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          30,
+          144,
+          154,
+          362
+        ],
+        "label": "bicyclists",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "82_bicycles_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          18,
+          255,
+          180,
+          400
+        ],
+        "label": "bicycles",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "82_ride_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          132,
+          208,
+          418
+        ],
+        "label": "ride",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      },
+      {
+        "semantic_unit_id": "82_review1000_1_background_cyclists",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          346,
+          147,
+          618,
+          290
+        ],
+        "label": "background cyclists",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "82_review1000_2_urban_cycle_lane",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          0,
+          640,
+          427
+        ],
+        "label": "urban cycle lane",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "83.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "83_geese_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          93,
+          125,
+          268,
+          229
+        ],
+        "label": "geese",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "83_geese_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          301,
+          201,
+          505,
+          324
+        ],
+        "label": "geese",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "83_pond_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          1,
+          638,
+          478
+        ],
+        "label": "pond",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "84.jpg": {
+    "image_size": [
+      640,
+      426
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 2,
+    "picked": [
+      {
+        "semantic_unit_id": "84_caboose_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          20,
+          103,
+          588,
+          339
+        ],
+        "label": "caboose",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "84_railroad_tracks_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          320,
+          638,
+          424
+        ],
+        "label": "railroad tracks",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "85.jpg": {
+    "image_size": [
+      640,
+      428
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 2,
+    "picked": [
+      {
+        "semantic_unit_id": "85_elephant_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          202,
+          176,
+          412,
+          351
+        ],
+        "label": "elephant",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "85_forest_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          1,
+          637,
+          425
+        ],
+        "label": "forest",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "86.jpg": {
+    "image_size": [
+      426,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "86_cranes_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          70,
+          71,
+          345,
+          638
+        ],
+        "label": "cranes",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "86_cranes_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          1,
+          1,
+          172,
+          470
+        ],
+        "label": "cranes",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "86_cage_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          1,
+          424,
+          638
+        ],
+        "label": "cage",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "87.jpg": {
+    "image_size": [
+      640,
+      429
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "87_stop_sign_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          64,
+          19,
+          312,
+          269
+        ],
+        "label": "stop sign",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "87_stop_sign_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          280,
+          307,
+          295,
+          322
+        ],
+        "label": "stop sign",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "87_street_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          236,
+          640,
+          429
+        ],
+        "label": "street",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "88.jpg": {
+    "image_size": [
+      640,
+      427
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "88_sheep_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          4,
+          159,
+          247,
+          408
+        ],
+        "label": "sheep",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "88_lambs_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          332,
+          169,
+          493,
+          322
+        ],
+        "label": "lambs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "88_lambs_1",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          203,
+          194,
+          345,
+          340
+        ],
+        "label": "lambs",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "88_field_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          78,
+          638,
+          425
+        ],
+        "label": "field",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "89.jpg": {
+    "image_size": [
+      500,
+      429
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 2,
+    "picked": [
+      {
+        "semantic_unit_id": "89_horse_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          128,
+          143,
+          309,
+          346
+        ],
+        "label": "horse",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "89_forest_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          1,
+          498,
+          427
+        ],
+        "label": "forest",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "90.jpg": {
+    "image_size": [
+      640,
+      453
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 6,
+    "picked": [
+      {
+        "semantic_unit_id": "90_traffic_light_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          288,
+          18,
+          332,
+          91
+        ],
+        "label": "traffic light",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "90_traffic_light_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          285,
+          102,
+          333,
+          151
+        ],
+        "label": "traffic light",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "90_traffic_light_0",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          272,
+          250,
+          277,
+          263
+        ],
+        "label": "traffic light",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "90_traffic_light_0",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          322,
+          105,
+          334,
+          149
+        ],
+        "label": "traffic light",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "90_street_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          275,
+          639,
+          452
+        ],
+        "label": "street",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      },
+      {
+        "semantic_unit_id": "90_cars_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          225,
+          251,
+          292
+        ],
+        "label": "cars",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "91.jpg": {
+    "image_size": [
+      640,
+      424
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 6,
+    "picked": [
+      {
+        "semantic_unit_id": "91_elephants_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          132,
+          100,
+          392,
+          334
+        ],
+        "label": "elephants",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "91_elephants_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          530,
+          119,
+          638,
+          215
+        ],
+        "label": "elephants",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "91_elephants_0",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          1,
+          74,
+          76,
+          226
+        ],
+        "label": "elephants",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "91_elephants_0",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          404,
+          143,
+          453,
+          228
+        ],
+        "label": "elephants",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "91_zoo_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          2,
+          637,
+          422
+        ],
+        "label": "zoo",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      },
+      {
+        "semantic_unit_id": "91_people_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          2,
+          294,
+          638,
+          422
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  },
+  "92.jpg": {
+    "image_size": [
+      500,
+      375
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 7,
+    "picked": [
+      {
+        "semantic_unit_id": "92_bison_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          353,
+          199,
+          454,
+          278
+        ],
+        "label": "bison",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "92_bison_0",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          141,
+          194,
+          231,
+          261
+        ],
+        "label": "bison",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "92_bison_0",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          266,
+          201,
+          343,
+          261
+        ],
+        "label": "bison",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "92_bison_0",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          37,
+          221,
+          70,
+          256
+        ],
+        "label": "bison",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "92_bison_0",
+        "candidate_instance": 4,
+        "kept_for_union": true,
+        "box": [
+          78,
+          238,
+          104,
+          255
+        ],
+        "label": "bison",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "92_graze_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          4,
+          187,
+          487,
+          285
+        ],
+        "label": "graze",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      },
+      {
+        "semantic_unit_id": "92_ocean_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          24,
+          499,
+          208
+        ],
+        "label": "ocean",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "93.jpg": {
+    "image_size": [
+      640,
+      428
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "93_elephant_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          262,
+          160,
+          385,
+          253
+        ],
+        "label": "elephant",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "93_rhinoceros_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          13,
+          198,
+          103,
+          246
+        ],
+        "label": "rhinoceros",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "93_review1000_0_woodland_grassland",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          0,
+          640,
+          428
+        ],
+        "label": "woodland grassland",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "94.jpg": {
+    "image_size": [
+      551,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 2,
+    "picked": [
+      {
+        "semantic_unit_id": "94_sheep_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          93,
+          66,
+          490,
+          365
+        ],
+        "label": "sheep",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "94_grass_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          1,
+          182,
+          550,
+          638
+        ],
+        "label": "grass",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      }
+    ]
+  },
+  "95.jpg": {
+    "image_size": [
+      640,
+      393
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 2,
+    "picked": [
+      {
+        "semantic_unit_id": "95_ferret_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          126,
+          67,
+          504,
+          276
+        ],
+        "label": "ferret",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "95_remote_control_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          15,
+          230,
+          630,
+          386
+        ],
+        "label": "remote control",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "96.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "96_review1000_0_distant_sheep_flock",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          81,
+          308,
+          634,
+          377
+        ],
+        "label": "distant sheep flock",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "96_mist_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          130,
+          640,
+          322
+        ],
+        "label": "mist",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      },
+      {
+        "semantic_unit_id": "96_field_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          5,
+          312,
+          635,
+          477
+        ],
+        "label": "field",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      },
+      {
+        "semantic_unit_id": "96_review1000_2_foreground_tree_canopy",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          0,
+          640,
+          221
+        ],
+        "label": "foreground tree canopy",
+        "semantic_type": "scene_context",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "97.jpg": {
+    "image_size": [
+      500,
+      281
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 4,
+    "picked": [
+      {
+        "semantic_unit_id": "97_people_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          5,
+          2,
+          495,
+          279
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      },
+      {
+        "semantic_unit_id": "97_video_game_controllers_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          177,
+          245,
+          234,
+          275
+        ],
+        "label": "video game controllers",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "97_video_game_controllers_1",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          5,
+          118,
+          114,
+          240
+        ],
+        "label": "video game controllers",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "97_play_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          0,
+          0,
+          500,
+          281
+        ],
+        "label": "play",
+        "semantic_type": "action_relation",
+        "crop_policy": "preserve_participants"
+      }
+    ]
+  },
+  "98.jpg": {
+    "image_size": [
+      479,
+      640
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 20,
+    "picked": [
+      {
+        "semantic_unit_id": "98_clock_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          254,
+          26,
+          328,
+          100
+        ],
+        "label": "clock",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          265,
+          342,
+          390,
+          610
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 1,
+        "kept_for_union": true,
+        "box": [
+          138,
+          398,
+          216,
+          516
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 2,
+        "kept_for_union": true,
+        "box": [
+          33,
+          274,
+          81,
+          410
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 3,
+        "kept_for_union": true,
+        "box": [
+          84,
+          271,
+          126,
+          396
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 4,
+        "kept_for_union": true,
+        "box": [
+          71,
+          400,
+          139,
+          515
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 5,
+        "kept_for_union": true,
+        "box": [
+          241,
+          245,
+          259,
+          302
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 6,
+        "kept_for_union": true,
+        "box": [
+          199,
+          244,
+          215,
+          292
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 7,
+        "kept_for_union": true,
+        "box": [
+          261,
+          250,
+          283,
+          312
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 8,
+        "kept_for_union": true,
+        "box": [
+          180,
+          244,
+          199,
+          294
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 9,
+        "kept_for_union": true,
+        "box": [
+          153,
+          253,
+          175,
+          309
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 10,
+        "kept_for_union": true,
+        "box": [
+          129,
+          250,
+          144,
+          300
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 11,
+        "kept_for_union": true,
+        "box": [
+          107,
+          251,
+          127,
+          307
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 12,
+        "kept_for_union": true,
+        "box": [
+          140,
+          251,
+          161,
+          307
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 13,
+        "kept_for_union": true,
+        "box": [
+          290,
+          250,
+          308,
+          303
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 14,
+        "kept_for_union": true,
+        "box": [
+          440,
+          471,
+          461,
+          610
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 15,
+        "kept_for_union": true,
+        "box": [
+          75,
+          247,
+          90,
+          307
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 16,
+        "kept_for_union": true,
+        "box": [
+          59,
+          246,
+          76,
+          300
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_people_1",
+        "candidate_instance": 17,
+        "kept_for_union": true,
+        "box": [
+          278,
+          249,
+          294,
+          298
+        ],
+        "label": "people",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "98_courtyard_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          19,
+          285,
+          461,
+          611
+        ],
+        "label": "courtyard",
+        "semantic_type": "entity",
+        "crop_policy": "preserve_group"
+      }
+    ]
+  },
+  "99.jpg": {
+    "image_size": [
+      640,
+      480
+    ],
+    "semantic_valid": true,
+    "num_kept_boxes": 3,
+    "picked": [
+      {
+        "semantic_unit_id": "99_cow_0",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          122,
+          156,
+          464,
+          467
+        ],
+        "label": "cow",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      },
+      {
+        "semantic_unit_id": "99_market_stall_1",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          3,
+          3,
+          636,
+          470
+        ],
+        "label": "market stall",
+        "semantic_type": "scene_context",
+        "crop_policy": "global_mild"
+      },
+      {
+        "semantic_unit_id": "99_motorcycle_2",
+        "candidate_instance": 0,
+        "kept_for_union": true,
+        "box": [
+          25,
+          202,
+          134,
+          352
+        ],
+        "label": "motorcycle",
+        "semantic_type": "entity",
+        "crop_policy": "tight_jitter"
+      }
+    ]
+  }
+}
