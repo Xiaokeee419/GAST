@@ -8,7 +8,7 @@ The original license supplied with the M-Attack-V2 source snapshot is preserved 
 
 ## PRAF-Attack
 
-Five-model preprocessing, visual-layer selection, and the global branch follow the implementation conventions in `BiiiGerrr/PRAF-Attack`, based on source revision `883f70a84de8a43efbc80cc999f560dab1e7f280`. That source snapshot did not include a LICENSE file; permission to publicly distribute the relevant code still needs to be confirmed.
+Our surrogate ensemble, intermediate layer range and global branch use the same settings as PRAF-Attack (BiiiGerrr/PRAF-Attack).
 
 ## Dependencies and Weights
 
