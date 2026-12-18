@@ -82,6 +82,4 @@ Evaluators use this manifest to associate adversarial images with target images.
 
 ## Acknowledgments
 
-Parts of this implementation build on [M-Attack](https://github.com/VILA-Lab/M-Attack) and [PRAF-Attack](https://github.com/BiiiGerrr/PRAF-Attack).
-
-Data preparation uses public resources provided by [MPCAttack](https://github.com/LiYuanBoJNU/MPCAttack). We thank the authors of these projects. See the [third-party notices](THIRD_PARTY_NOTICES.md) for sources and licensing details.
+We thank the authors of M-Attack, PRAF-Attack and MPCAttack for releasing their code and data. Third-party sources and licenses are listed in THIRD_PARTY_NOTICES.md.
