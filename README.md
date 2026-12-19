@@ -82,4 +82,8 @@ Evaluators use this manifest to associate adversarial images with target images.
 
 ## Acknowledgments
 
-We thank the authors of M-Attack, PRAF-Attack and MPCAttack for releasing their code and data. Third-party sources and licenses are listed in THIRD_PARTY_NOTICES.md.
+We thank the authors of M-Attack, PRAF-Attack and MPCAttack for releasing their code and data. Third-party sources and licenses are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## License
+
+This project is released under the MIT License. See [LICENSE](LICENSE) for details.
